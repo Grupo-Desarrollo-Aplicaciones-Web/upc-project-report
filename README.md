@@ -1015,9 +1015,9 @@ Las metas son objetivos propuestos, no resultados. El plazo se cuenta desde la p
 | BG-02 | Diego (S2) | Mantiene actualizados los abonos y comparte la revisión contable. | Historial de abonos y exportación filtrada. | Como administrador deseo registrar abonos para reducir el saldo con trazabilidad (US-006). Como administrador deseo exportar las obligaciones filtradas para preparar la revisión contable (US-008). |
 | BG-03 | Rosa (S1) | Explica el saldo de una compra sin recurrir a otras fuentes. | Detalle de compra con historial. | Como dueño de mype deseo revisar los movimientos de una compra para verificar cuánto falta pagar (US-007). |
 
-![Impact Map local de CREDITOR](assets/research/tb1/impact-map-local.svg)
+![Impact Map de CREDITOR: objetivos, actores, impactos, entregables e historias](assets/tb2/impact-map.png)
 
-[Fuente editable del Impact Map](assets/research/tb1/impact-map-local.mmd). El diagrama conserva la versión local de TB1; la tabla anterior es la versión vigente. **Pendiente del equipo:** elaborar el Impact Map en UXPressia e insertar su captura.
+Elaboración propia.
 
 ## 3.3 Product Backlog
 
@@ -1046,7 +1046,9 @@ El orden responde al valor para el negocio: primero la comprensión de la propue
 
 Total: **90 SP** (Sprint 1: 12; Sprint 2: 26; Sprint 3: 50; Sprint 4: 2 SP nuevos). El Sprint 4 retoma además la publicación y validación de historias ya implementadas, según su [Sprint Backlog](#5243-sprint-backlog-4). Las estimaciones de las historias incorporadas en TB2 requieren confirmación del equipo y el estado de aceptación de cada historia se registra en su sprint.
 
-**Pendiente del equipo:** crear el Product Backlog en Trello, Jira o YouTrack con este orden e insertar la captura y la URL pública del tablero.
+![Tablero del Product Backlog agrupado por sprint](assets/tb2/product-backlog-board.png)
+
+Elaboración propia. **Pendiente:** URL pública del tablero en Trello, Jira o YouTrack.
 
 # Capítulo IV: Product Design
 
