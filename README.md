@@ -1573,6 +1573,7 @@ El Sprint 4 se orienta a la versión final de los productos digitales.
 | Acuerdos | Publicar los Web Services y la aplicación conectada, asumir las tareas T4-01 a T4-10 e integrar mediante feature branches y Pull Requests. |
 | Definition of Done | Criterios de aceptación verificados, pruebas aprobadas, versión publicada, documentación actualizada y revisión de un compañero. |
 | Seguimiento | Dos reuniones de sincronización por semana en Google Meet. |
+| Confirmación | Los tres integrantes confirman sus perfiles, acciones, liderazgo y tareas asignadas. |
 
 #### 5.2.4.2 Aspect Leaders and Collaborators
 
@@ -1592,14 +1593,14 @@ El objetivo es publicar y validar la versión final.
 
 | Story Id | Story Title | Task Id | Task Title | Task Description | Estimation (Hours) | Assigned To | Status |
 |---|---|---|---|---|---:|---|---|
-| US-001 | Conocer la propuesta | T4-01 | Actualizar el Landing Page | Textos finales, meta tags y video About-the-Product incrustado. | 6 | Sebastián Gutarra | To-do |
-| US-010 | Elegir idioma | T4-02 | Completar i18n y a11y | Revisar en_US y es_419, atributos ARIA, foco y contraste. | 5 | Sebastián Gutarra | To-do |
-| US-011 | Acceder según segmento | T4-03 | Conectar llamados a la acción | Dirigir cada CTA a su vista en la aplicación final e incrustar About-the-Team. | 4 | Juan Manuel Santos | To-do |
-| US-004 | Consultar obligaciones | T4-04 | Publicar vistas conectadas | Configurar la URL de la API y verificar el panel y los filtros. | 8 | Sebastián Gutarra | To-do |
-| US-005 | Registrar compra | T4-05 | Verificar compra en producción | Probar registro, validaciones y adjuntos en el entorno publicado. | 6 | Juan Manuel Santos | To-do |
-| US-006 | Registrar abono | T4-06 | Verificar abonos en producción | Probar abonos, sobreabono y concurrencia contra la API publicada. | 6 | Miguel Egocheaga | To-do |
-| TS-003 | Contrato OpenAPI | T4-07 | Desplegar Web Services | Hosting, MySQL, migraciones, secretos, CORS y salud. | 8 | Miguel Egocheaga | To-do |
-| TS-003 | Contrato OpenAPI | T4-08 | Publicar documentación | Verificar Swagger/OpenAPI y capturar interacciones con datos de muestra. | 4 | Miguel Egocheaga | To-do |
+| US-001 | Conocer la propuesta | T4-01 | Actualizar el Landing Page | Textos finales, meta tags y video About-the-Product incrustado. | 6 | Sebastián Gutarra | In-Process |
+| US-010 | Elegir idioma | T4-02 | Completar i18n y a11y | Revisar en_US y es_419, atributos ARIA, foco y contraste. | 5 | Sebastián Gutarra | In-Process |
+| US-011 | Acceder según segmento | T4-03 | Conectar llamados a la acción | Dirigir cada CTA a su vista en la aplicación final e incrustar About-the-Team. | 4 | Juan Manuel Santos | In-Process |
+| US-004 | Consultar obligaciones | T4-04 | Publicar vistas conectadas | Configurar la URL de la API y verificar el panel y los filtros. | 8 | Sebastián Gutarra | In-Process |
+| US-005 | Registrar compra | T4-05 | Verificar compra en producción | Probar registro, validaciones y adjuntos en el entorno publicado. | 6 | Juan Manuel Santos | In-Process |
+| US-006 | Registrar abono | T4-06 | Verificar abonos en producción | Probar abonos, sobreabono y concurrencia contra la API publicada. | 6 | Miguel Egocheaga | In-Process |
+| TS-003 | Contrato OpenAPI | T4-07 | Desplegar Web Services | Hosting, MySQL, migraciones, secretos, CORS y salud. | 8 | Miguel Egocheaga | In-Process |
+| TS-003 | Contrato OpenAPI | T4-08 | Publicar documentación | Verificar Swagger/OpenAPI y capturar interacciones con datos de muestra. | 4 | Miguel Egocheaga | In-Process |
 | — | Validación | T4-09 | Entrevistas de validación | Realizar 3 a 5 sesiones por segmento y registrar heurísticas. | 8 | Juan Manuel Santos | To-do |
 | — | Entrega | T4-10 | Videos finales | Editar About-the-Product y About-the-Team y publicarlos. | 8 | Equipo | To-do |
 
