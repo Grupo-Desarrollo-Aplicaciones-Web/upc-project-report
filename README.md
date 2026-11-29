@@ -2339,15 +2339,75 @@ Los endpoints implementados se describen en [5.2.3.6](#5236-services-documentati
 
 ### 5.3.1 Diseño de entrevistas
 
-Protocolo por completar y revisar con el equipo: consentimiento, perfil y segmento, tareas sobre la versión identificada, preguntas de comprensión, observación de errores y cierre. Evaluar navegación, compra/abono, lectura de moneda/saldo y recuperación de errores con usuarios objetivo. Registrar hallazgos contra las heurísticas del Anexo D, sin asignar resultados ni porcentajes antes de observarlos.
+Cada sesión dura de 20 a 30 minutos, se graba con consentimiento y usa datos ficticios. Se requieren de 3 a 5 participantes por segmento. El participante usa el [Landing Page](https://grupo-desarrollo-aplicaciones-web.github.io/creditor-landing-page/) y la aplicación, pensando en voz alta; el moderador no guía la solución.
+
+| Momento | Actividad | Duración |
+|---|---|---:|
+| Apertura | Consentimiento, perfil (nombre, edad, distrito, rol, dispositivo y navegador). | 3 min |
+| Landing Page | Explicar con sus palabras qué ofrece el producto, a quién se dirige y elegir el llamado a la acción que le corresponde. | 5 min |
+| Aplicación | Realizar las tareas de su segmento. | 15 min |
+| Cierre | Utilidad percibida, dificultades y mejoras. | 5 min |
+
+| Segmento | Tareas | User flows evaluados |
+|---|---|---|
+| S1: dueños de mypes | 1. Identificar cuánto debe por moneda. 2. Encontrar el próximo vencimiento. 3. Explicar el saldo de una compra con abonos. 4. Revisar las cuotas de un préstamo (en la versión conectada). | Consulta de obligaciones, historial de abonos y préstamos. |
+| S2: administradores o finanzas | 1. Registrar un proveedor y una compra a crédito. 2. Registrar un abono parcial. 3. Corregir un sobreabono. 4. Filtrar y exportar obligaciones (en la versión conectada). | Registro de compra, abono, error y exportación. |
+
+Preguntas de cierre para ambos segmentos:
+
+1. ¿Qué fue lo más fácil y lo más difícil?
+2. ¿Qué significa para usted el saldo mostrado y de dónde sale?
+3. ¿Qué información le faltó para decidir un pago?
+4. ¿Cómo lo hace hoy y en qué cambiaría su trabajo usar CREDITOR?
+5. Del 1 al 5, ¿qué tan probable es que lo use cada semana? ¿Por qué?
+
+Por tarea se registra: completada sin ayuda, con ayuda o no completada; tiempo; errores; y cita breve.
 
 ### 5.3.2 Registro de entrevistas
 
-Pendiente: nombre, edad, distrito, segmento, captura representativa, enlace privado Stream, inicio hh:mm:ss, duración y resumen por participante. El registro final consolidará el MP4 de entrevistas con los cortes indicados por el curso; no se sustituyen con guiones o capturas técnicas. No se han inventado participantes ni grabaciones.
+**Estado: sesiones pendientes de realizar.**
+
+| Código | Segmento | Nombres y apellidos | Edad / Distrito | Captura | URL en Microsoft Stream | Inicio / Duración |
+|---|---|---|---|---|---|---|
+| V-S1-01 | S1 | Pendiente | — | — | — | — |
+| V-S1-02 | S1 | Pendiente | — | — | — | — |
+| V-S1-03 | S1 | Pendiente | — | — | — | — |
+| V-S2-01 | S2 | Pendiente | — | — | — | — |
+| V-S2-02 | S2 | Pendiente | — | — | — | — |
+| V-S2-03 | S2 | Pendiente | — | — | — | — |
+
+Cada sesión llevará además un resumen descriptivo de las apreciaciones del participante sobre las tareas asignadas.
 
 ### 5.3.3 Evaluaciones según heurísticas
 
-Pendiente: observación, heurística, severidad justificada, evidencia temporal, cambio propuesto y verificación posterior por hallazgo. El análisis debe separar resultados por segmento y distinguir problemas detectados de mejoras todavía propuestas. No existe una evaluación heurística final ejecutada que esta reorganización pueda declarar aprobada.
+**UX Heuristics & Principles Evaluation (Usability – Inclusive Design – Information Architecture)**
+
+| Campo | Registro |
+|---|---|
+| Carrera | Ingeniería de Software |
+| Curso | Aplicaciones Web |
+| Sección | 16127 |
+| Profesor | Villafuerte Bazán, Oscar Iván |
+| Auditor | Grupo 2 – CREDITOR |
+| Cliente(s) | Participantes de las sesiones de validación (por registrar) |
+| Sitio o app a evaluar | CREDITOR: Landing Page y Web Application |
+
+**Tareas a evaluar:** comprender la propuesta y elegir un llamado a la acción; consultar obligaciones; registrar proveedor y compra; registrar un abono; revisar historial; exportar obligaciones; consultar préstamos. **No incluidas:** administración de usuarios, tesorería, cotización externa y suscripciones.
+
+| Nivel | Escala de severidad |
+|---:|---|
+| 1 | Problema superficial: se supera con facilidad u ocurre con muy poca frecuencia. |
+| 2 | Problema menor: más frecuente o algo más difícil de superar; prioridad baja. |
+| 3 | Problema mayor: frecuente o los usuarios no logran resolverlo; prioridad alta. |
+| 4 | Problema muy grave: impide continuar; debe corregirse antes del lanzamiento. |
+
+**Tabla resumen** (se completa con los hallazgos observados):
+
+| # | Problema | Escala de severidad | Heurística o principio violado |
+|---:|---|---:|---|
+| 1 | Pendiente de las sesiones | — | — |
+
+**Descripción de problemas.** Cada hallazgo incluirá: título, severidad, heurística violada, descripción, captura de pantalla y recomendación.
 
 ## 5.4 Video About-the-Product
 
