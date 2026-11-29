@@ -160,13 +160,10 @@ Los conteos no miden horas ni desempeño. **Pendiente del equipo:** capturas de 
 - [Capítulo III: Requirements Specification](#capítulo-iii-requirements-specification)
   - [3.1 User Stories](#31-user-stories)
     - [3.1.1 Epics y To-Be Scenario Mapping](#311-epics-y-to-be-scenario-mapping)
-    - [3.1.2 Functional User Stories](#312-functional-user-stories)
-    - [3.1.3 Reglas observables del incremento AV2](#313-reglas-observables-del-incremento-av2)
-    - [3.1.4 Acceptance Criteria](#314-acceptance-criteria)
+    - [3.1.2 Reglas observables del incremento AV2](#312-reglas-observables-del-incremento-av2)
   - [3.2 Impact Mapping](#32-impact-mapping)
     - [3.2.1 Objetivos SMART propuestos](#321-objetivos-smart-propuestos)
   - [3.3 Product Backlog](#33-product-backlog)
-    - [3.3.1 Technical Stories](#331-technical-stories)
 - [Capítulo IV: Product Design](#capítulo-iv-product-design)
   - [4.1 Style Guidelines](#41-style-guidelines)
     - [4.1.1 General Style Guidelines](#411-general-style-guidelines)
@@ -246,7 +243,9 @@ Los conteos no miden horas ni desempeño. **Pendiente del equipo:** capturas de 
   - [5.4 Video About-the-Product](#54-video-about-the-product)
 - [Conclusiones y recomendaciones](#conclusiones-y-recomendaciones)
   - [Conclusiones](#conclusiones)
+    - [Contraste con el proceso Lean UX](#contraste-con-el-proceso-lean-ux)
   - [Recomendaciones](#recomendaciones)
+    - [Roadmap propuesto](#roadmap-propuesto)
   - [Video About-the-Team](#video-about-the-team)
 - [Bibliografía](#bibliografía)
     - [Fuentes internas de implementación y Sprint 2](#fuentes-internas-de-implementación-y-sprint-2)
@@ -277,6 +276,7 @@ Los conteos no miden horas ni desempeño. **Pendiente del equipo:** capturas de 
   - [E. Reconciliación de las versiones local y remota](#e-reconciliación-de-las-versiones-local-y-remota)
     - [E.1 Aportes posteriores disponibles en origin/main](#e1-aportes-posteriores-disponibles-en-originmain)
   - [F. Auditoría de coherencia AV2: 13/11/2026](#f-auditoría-de-coherencia-av2-13112026)
+  - [G. Videos de Exposiciones](#g-videos-de-exposiciones)
 
 <!-- REPORT_TOC_END -->
 
@@ -2147,7 +2147,7 @@ La frontend utiliza un repositorio de datos local de demostración. La separaci�
 | POST `/api/v1/purchases/{purchaseId}/payments` | Registrar abono y actualizar saldo de forma atómica. | 201; 404 compra inaccesible; 422 sobreabono. | Diseño, TS-002 pendiente. |
 | OpenAPI | Describir autenticación, parámetros, schemas y respuestas reales. | Contrato concordante con servicio ejecutado. | TS-003 pendiente. |
 
-Fuente: [Technical Stories](#331-technical-stories). El proveedor debe pertenecer a la organización; la compra conserva moneda PEN/USD, referencia, descripción, importe y fechas. El abono hereda la moneda y no supera el saldo. Los errores HTTP son objetivos del diseño; las validaciones del navegador no equivalen a respuestas ejecutadas del backend.
+Fuente: [Technical Stories](#31-user-stories). El proveedor debe pertenecer a la organización; la compra conserva moneda PEN/USD, referencia, descripción, importe y fechas. El abono hereda la moneda y no supera el saldo. Los errores HTTP son objetivos del diseño; las validaciones del navegador no equivalen a respuestas ejecutadas del backend.
 
 #### 5.2.2.7 Software Deployment Evidence for Sprint Review
 
@@ -2311,7 +2311,15 @@ El objetivo es publicar y validar la versión final. Las tareas tienen entre 4 y
 
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
 |---|---|---|---|---|---|
-<!-- SPRINT4_COMMITS -->
+| upc-project-report | develop | [bbfc648](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/bbfc648) | docs(requirements): consolidate user stories, impact map and product backlog | — | 29/11/2026 |
+| upc-project-report | develop | [0dceeaf](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/0dceeaf) | docs(design): define SEO and meta tags for landing page and web application | — | 29/11/2026 |
+| upc-project-report | develop | [2f2b231](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/2f2b231) | docs(config): complete software configuration management section | — | 29/11/2026 |
+| upc-project-report | develop | [2f88a98](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/2f88a98) | docs(sprint): add sprint 4 plan and published deployment evidence | — | 29/11/2026 |
+| upc-project-report | develop | [bc505b9](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/bc505b9) | docs(validation): design validation interviews and heuristic evaluation format | — | 29/11/2026 |
+| upc-project-report | develop | [4ae7e1b](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/4ae7e1b) | docs(video): record about-the-product and about-the-team data | — | 29/11/2026 |
+| upc-project-report | develop | [9d752b8](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/9d752b8) | docs(conclusions): contrast lean ux hypotheses and add roadmap | — | 29/11/2026 |
+| upc-project-report | develop | [7200e0a](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/7200e0a) | docs(report): update cover, version log and collaboration insights | — | 29/11/2026 |
+| upc-project-report | develop | [13e9512](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/13e9512) | docs(report): add exposition videos annex, references and wording fixes | — | 29/11/2026 |
 
 Al 29/11/2026 no hay commits nuevos del Sprint 4 en el repositorio público del Landing Page (su rama `develop` no registra cambios posteriores al 18/09/2026) y los repositorios de frontend y backend no están publicados.
 
