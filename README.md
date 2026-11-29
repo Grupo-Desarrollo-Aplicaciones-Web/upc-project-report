@@ -1394,27 +1394,55 @@ Este capítulo registra el incremento técnico local AV2 al **13 de noviembre de
 
 ### 5.1.1 Software Development Environment Configuration
 
-| Componente | Configuración del código |
-|---|---|
-| Frontend | Vue 3, PrimeVue, Vite; dependencias exactas en package-lock.json y Node según engines. |
-| Backend | C# / ASP.NET Core, EF Core, solución Creditor.sln por capas. |
-| Base de datos | MySQL 8.4 local; PostgreSQL como proveedor de regresión, SQLite auxiliar. |
-| Contrato | OpenAPI generado y Scalar como interfaz de consulta. |
-| Pruebas | Vitest y Playwright; xUnit de dominio/API y pruebas de migración con motor real. |
-| Investigación/diseño | Artefactos locales conservados; sincronización y sesiones reales Figma/UXPressia pendientes. |
+| Actividad | Producto | Propósito en el proyecto | Ruta de acceso o descarga |
+|---|---|---|---|
+| Project Management | Trello | Product Backlog y Sprint Boards (tablero por registrar). | https://trello.com |
+| Project Management | GitHub | Organización, repositorios y colaboración. | https://github.com/Grupo-Desarrollo-Aplicaciones-Web |
+| Requirements Management | UXPressia | User Personas, Journey, Empathy e Impact Maps. | https://uxpressia.com |
+| Requirements Management | Miro / FigJam | EventStorming. | https://miro.com · https://www.figma.com/figjam/ |
+| Product UX/UI Design | Figma | Wireframes, mock-ups y prototipos. | https://www.figma.com |
+| Product UX/UI Design | Lucidchart | Wireflows, User Flows y UML. | https://www.lucidchart.com |
+| Software Architecture | Mermaid / Structurizr | Diagramas C4, clases y base de datos como código. | https://mermaid.js.org · https://structurizr.com |
+| Software Development | Git | Control de versiones. | https://git-scm.com/downloads |
+| Software Development | Visual Studio Code / WebStorm / Rider | Edición de código. | https://code.visualstudio.com · https://www.jetbrains.com |
+| Software Development | Node.js y npm | Ejecución y construcción del Landing Page y la Web Application. | https://nodejs.org |
+| Software Development | Vue 3, PrimeVue y Vite | Interfaces web con componentes Material. | https://vuejs.org · https://primevue.org · https://vite.dev |
+| Software Development | .NET SDK, ASP.NET Core y EF Core | RESTful API en C#. | https://dotnet.microsoft.com/download |
+| Software Development | MySQL 8.4 (PostgreSQL como regresión) | Persistencia relacional. | https://dev.mysql.com/downloads/ · https://www.postgresql.org/download/ |
+| Software Testing | Vitest, Playwright y xUnit | Pruebas unitarias, de navegador y de API. | https://vitest.dev · https://playwright.dev · https://xunit.net |
+| Software Documentation | OpenAPI (Swashbuckle) y Scalar | Contrato y consulta de los Web Services. | https://swagger.io/specification/ · https://scalar.com |
+| Software Documentation | Markdown y Pandoc | Informe y exportación. | https://www.markdownguide.org · https://pandoc.org |
+| Software Deployment | GitHub Pages y GitHub Actions | Publicación de sitios estáticos y automatización. | https://pages.github.com |
+| Comunicación | Google Meet, Microsoft Stream y YouTube | Reuniones y publicación de videos. | https://meet.google.com · https://www.microsoft.com/microsoft-365/microsoft-stream · https://www.youtube.com |
 
-Los scripts del backend y su README son la fuente de arranque. Ejecutarlos desde la raíz del repo o mediante su ruta absoluta evita el error de buscar `./creditor-backend` desde la carpeta personal. La variable `VITE_API_BASE_URL` debe apuntar a `/api/v1` del backend y CORS debe admitir el origen exacto de Vite. Los puertos de pruebas son distintos del entorno cotidiano.
+El código usa Vue 3 y PrimeVue con las versiones fijadas en `package-lock.json`. Los scripts del backend y su README son la fuente de arranque. La variable `VITE_API_BASE_URL` apunta a `/api/v1` del backend y CORS admite el origen exacto de la aplicación.
 
 ### 5.1.2 Source Code Management
 
-| Repositorio | Alcance | Estado de este incremento |
-|---|---|---|
-| upc-project-report | Informe, diagramas y evidencia auditada. | Feature documental integrada localmente en develop. |
-| creditor-web-app | Práctica y workspace conectado. | Features por CSV y préstamos; diseño conservado. |
-| creditor-backend | API, dominio, persistencia y pruebas. | Fix abonos, feature préstamos y feature MySQL/Scalar. |
-| creditor-landing-page | Presentación pública y CTA. | Sin cambios en esta auditoría. |
+El equipo usa Git y GitHub, en la organización [Grupo-Desarrollo-Aplicaciones-Web](https://github.com/Grupo-Desarrollo-Aplicaciones-Web).
 
-GitFlow: partir de develop, trabajar en feature/fix, validar, realizar commits lógicos con `MIguelAngelES7 <95198651+MiguelAngel0107@users.noreply.github.com>` y fusionar con `--no-ff` a develop. No se modifica main ni se publica. Los merges locales no constituyen revisión por pares. Se conservan los autores y commits previos; no se reescribe su historia. El [registro AV2](docs/av2/estado-implementacion.md) identifica los cortes comprobados.
+| Producto | Repositorio | Estado verificado el 29/11/2026 |
+|---|---|---|
+| Informe | [upc-project-report](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report) | Público. |
+| Landing Page | [creditor-landing-page](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/creditor-landing-page) | Público; ramas `develop`, `feature/*` y `gh-pages`. |
+| Frontend Web Application | `creditor-web-app` | No figura en la organización pública: pendiente de publicar. |
+| Web Services (con pruebas unitarias y de integración) | `creditor-backend` | No figura en la organización pública: pendiente de publicar. |
+
+**GitFlow.** Se aplica el modelo de Vincent Driessen:
+
+| Rama | Origen | Nombre | Integración |
+|---|---|---|---|
+| Principal | — | `main` | Solo versiones estables. |
+| Desarrollo | `main` | `develop` | Integra el siguiente incremento. |
+| Feature | `develop` | `feature/<tema-en-ingles>` | Merge `--no-ff` a `develop`. |
+| Release | `develop` | `release/<major.minor.patch>` | Merge a `main` con tag y de vuelta a `develop`. |
+| Hotfix | `main` | `hotfix/<tema-en-ingles>` | Merge a `main` y `develop`. |
+
+**Semantic Versioning 2.0.0.** Los releases usan `vMAJOR.MINOR.PATCH`: MAJOR para cambios incompatibles, MINOR para funcionalidad compatible y PATCH para correcciones. Plan: `v0.1.0` (AV1), `v0.2.0` (TB1), `v0.3.0` (AV2) y `v1.0.0` (TB2). Los tags solo se crean sobre versiones realmente liberadas.
+
+**Conventional Commits.** Formato `tipo(alcance): descripción`, con los tipos `feat`, `fix`, `docs`, `test`, `ci` y `chore`. Ejemplo: `feat(payments): register partial payments`.
+
+La [guía de colaboración](CONTRIBUTING.md) detalla identidad de autor y revisión. Se conserva la autoría de cada commit y no se reescribe la historia.
 
 ### 5.1.3 Source Code Style Guide & Conventions
 
@@ -1429,11 +1457,41 @@ GitFlow: partir de develop, trabajar en feature/fix, validar, realizar commits l
 | Cambios | Conventional Commits por unidad lógica; sin secretos ni archivos de dependencias generados. |
 | Evidencia | SHA, comando, entorno, resultado y límite de lo comprobado. |
 
+Todos los elementos se nombran en inglés. Referencias adoptadas:
+
+| Lenguaje | Convenciones principales | Referencia |
+|---|---|---|
+| HTML y CSS | Etiquetas semánticas, minúsculas, indentación de 2 espacios, clases `kebab-case`, atributos `alt` y ARIA. | Google HTML/CSS Style Guide; HTML Style Guide and Coding Conventions |
+| JavaScript | `camelCase` para variables y funciones, `PascalCase` para clases, módulos ES. | Google JavaScript Style Guide; MDN JavaScript guidelines |
+| Vue | Componentes `PascalCase` de varias palabras, props tipadas, `key` en listas. | Vue Style Guide |
+| C# y ASP.NET Core | `PascalCase` para tipos y miembros públicos, `camelCase` para locales, sufijo `Async`. | C# Coding Conventions; ASP.NET Core Engineering Guidelines |
+| Gherkin | Un comportamiento por escenario, tercera persona, sin detalles de interfaz. | Gherkin Conventions for Readable Specifications |
+
 ### 5.1.4 Software Deployment Configuration
 
-`npm run build` produce archivos estáticos de la SPA. ASP.NET Core necesita proceso servidor y MySQL necesita instancia de base de datos; GitHub Pages por sí solo no ejecuta ninguno de esos dos servicios. Scalar documenta la API, no sustituye su alojamiento. Los secretos se configuran fuera del repositorio y el contenido privado requiere almacenamiento persistente.
+**Landing Page y demostración web (GitHub Pages).**
 
-El alcance solicitado permanece local. La publicación histórica de la landing AV1 corresponde al commit cf734ff y su registro previo; no se interpreta como despliegue de la aplicación/API actuales. Para una entrega con deployment deberán registrarse por separado URL HTTPS de frontend/API, commit, health, CORS, migraciones y pruebas posteriores al despliegue.
+1. Clonar `creditor-landing-page` y trabajar en una rama feature.
+2. Ejecutar `npm ci` y `npm run build`; el resultado queda en `dist/`.
+3. Publicar el contenido construido. La versión vigente se sirve en [https://grupo-desarrollo-aplicaciones-web.github.io/creditor-landing-page/](https://grupo-desarrollo-aplicaciones-web.github.io/creditor-landing-page/) y la aplicación en [https://grupo-desarrollo-aplicaciones-web.github.io/creditor-landing-page/app/](https://grupo-desarrollo-aplicaciones-web.github.io/creditor-landing-page/app/); [deployment.json](https://grupo-desarrollo-aplicaciones-web.github.io/creditor-landing-page/deployment.json) registra las versiones de origen.
+4. El workflow `deploy.yml` de la rama `develop` automatiza la construcción y publicación del Landing Page ante cada push.
+5. Verificar respuesta HTTP 200, navegación, idiomas y llamados a la acción.
+
+**Frontend Web Application conectada.**
+
+1. Definir `VITE_API_BASE_URL` con la URL HTTPS de la API terminada en `/api/v1`.
+2. Ejecutar `npm ci`, las pruebas y `npm run build`.
+3. Publicar `dist/` en un hosting estático y verificar inicio de sesión y operaciones contra la API.
+
+**Web Services (ASP.NET Core y MySQL).**
+
+1. Aprovisionar un servicio con runtime .NET y una instancia MySQL administrada.
+2. Configurar como variables secretas la cadena de conexión, la clave JWT, los orígenes CORS y la ruta persistente de archivos. Los secretos no se guardan en el repositorio.
+3. Ejecutar `dotnet publish -c Release` y desplegar el resultado.
+4. Aplicar las migraciones de EF Core para MySQL.
+5. Verificar `/health/live`, `/health/ready`, `/swagger/v1/swagger.json` y `/scalar/v1`.
+
+GitHub Pages no ejecuta ASP.NET Core ni MySQL; el despliegue de los Web Services requiere un proveedor adicional, todavía por elegir.
 
 ## 5.2 Landing Page, Services & Applications Implementation
 
