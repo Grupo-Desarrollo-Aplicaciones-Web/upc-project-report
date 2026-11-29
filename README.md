@@ -2147,6 +2147,8 @@ Fuente: [Technical Stories](#331-technical-stories). El proveedor debe pertenece
 
 El usuario debe publicar las dos versiones para cumplir el criterio de TB1 del curso. Esa acción fue excluida de la preparación actual y no se presenta como pendiente técnico resuelto.
 
+**Actualización verificada el 29/11/2026.** La rama `gh-pages` (commit `d347484`) publica el Landing Page y una demostración de la Web Application en [https://grupo-desarrollo-aplicaciones-web.github.io/creditor-landing-page/app/](https://grupo-desarrollo-aplicaciones-web.github.io/creditor-landing-page/app/). El archivo [deployment.json](https://grupo-desarrollo-aplicaciones-web.github.io/creditor-landing-page/deployment.json) registra fecha 04/10/2026, fuente del Landing Page `e26fddd`, fuente de la aplicación `fd72446` y modo de datos en `localStorage` del navegador. Corresponde a una demostración sin Web Services propios.
+
 #### 5.2.2.8 Team Collaboration Insights during Sprint
 
 La preparación corrige el dominio de cartera de créditos a cuentas por pagar, reintegra la release anterior y separa implementación, datos locales, pruebas y despliegue. Los commits nuevos usan la cuenta de Miguel. Los insumos de Juan y Sebastián se reconocen en la evidencia histórica del capítulo 00; no se les atribuye el código nuevo sin commits o artefactos propios.
@@ -2200,6 +2202,17 @@ Este inventario registra bloques realizados; no inventa duración ni horas traba
 
 Los commits por repositorio, rama y usuario se registran en [evidencia AV2](docs/av2/estado-implementacion.md). La feature del informe conserva los commits de la rama unificada local y las aportaciones de main antes de corregir el contenido. Las referencias remotas ya guardadas se usan como antecedentes; no hubo push ni reescritura de autores.
 
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|---|---|---|---|---|---|
+| upc-project-report | develop | [835b48f](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/835b48f) | docs(report): add current US005 credit purchase evidence | — | 02/11/2026 |
+| upc-project-report | develop | [e089708](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/e089708) | docs(report): align AV2 chapters and diagrams with connected application | — | 13/11/2026 |
+| upc-project-report | develop | [251ced8](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/251ced8) | fix(report): validate chapter views and export canonical source once | — | 13/11/2026 |
+| upc-project-report | develop | [5c81372](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/5c81372) | docs(av2): record verified MySQL PostgreSQL Scalar and browser evidence | — | 13/11/2026 |
+| upc-project-report | main | [8745dc2](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/8745dc2) | docs: add ABET Student Outcome 5 section | — | 13/11/2026 |
+| upc-project-report | main | [6c3a8b4](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/6c3a8b4) | ci(report): auto-sync chapter views before export | — | 13/11/2026 |
+
+Los commits de `creditor-web-app` y `creditor-backend` de este sprint se agregarán cuando esos repositorios se publiquen en la organización.
+
 #### 5.2.3.5 Execution Evidence for Sprint Review
 
 La matriz AV2 distingue pruebas de dominio/API, migraciones PostgreSQL previas al cambio, migraciones MySQL y escenarios de navegador contra backend real. El escenario conectado usa datos ficticios, comprueba respuesta HTTP y persistencia; el test de demo usa almacenamiento independiente. Los archivos TRX/JUnit y registros que se adjunten son evidencia del comando ejecutado, no garantía de ausencia total de defectos.
@@ -2234,39 +2247,91 @@ Se preservó la identidad de los commits, las ramas por alcance y el historial d
 
 ### 5.2.4 Sprint 4
 
-**Estado: pendiente de documentación y aceptación del sprint TB2.** El código local posterior no permite afirmar por sí solo que este sprint ocurrió o fue aceptado.
+**Estado al 29/11/2026: sprint planificado, sin cierre.** La planificación, las asignaciones y las estimaciones de esta sección son una propuesta que el equipo debe confirmar. La evidencia incluida es la verificable en los repositorios y sitios publicados.
 
 #### 5.2.4.1 Sprint Planning 4
 
-Pendiente: fecha, duración, asistentes, revisión/retrospectiva previa y Sprint Goal aprobados. No se reconstruyen actas ni velocidad.
+| Sprint # | Sprint 4 |
+|---|---|
+| **Sprint Planning Background** | |
+| Date | Por registrar. |
+| Time | Por registrar. |
+| Location | Google Meet (propuesto). |
+| Prepared By | Santos Torres, Juan Manuel. |
+| Attendees (to planning meeting) | Por registrar. Convocados: Santos Torres, Juan Manuel / Egocheaga Suyo, Miguel Angel / Gutarra Velapatiño, Sebastián. |
+| Sprint 3 Review Summary | Incremento técnico local: abonos sucesivos, filtros y CSV, préstamos, MySQL y documentación con Scalar, con pruebas registradas. Sin despliegue de Web Services ni aceptación registrada del Product Owner. |
+| Sprint 3 Retrospective Summary | Reunión no registrada. Oportunidades observadas en los repositorios: publicar frontend y backend en la organización, revisar mediante Pull Requests y registrar actas y tablero. |
+| **Sprint Goal & User Stories** | |
+| Sprint 4 Goal | *Our focus is on* publicar la versión final de CREDITOR, desde el Landing Page hasta la aplicación conectada con sus servicios. *We believe it delivers* acceso en línea para registrar compras y revisar obligaciones *to* dueños y administradores de mypes. *This will be confirmed when* un participante de cada segmento complete desde las URL públicas el registro de una compra, un abono y la consulta de saldo. |
+| Sprint 4 Velocity | 31 Story Points (propuesto; sin velocidad histórica aceptada). |
+| Sum of Story Points | 31: US-001 (3), US-004 (8), US-005 (8), US-006 (5), US-010 (2), US-011 (2), TS-003 (3). |
 
 #### 5.2.4.2 Aspect Leaders and Collaborators
 
-Pendiente: acordar líderes y colaboradores por aspecto con los tres integrantes. La autoría técnica existente se conserva; no se inventan asignaciones.
+Los aspectos del Sprint 4 son Landing Page, Frontend Web Application, Web Services y despliegue, y validación con videos. L = Leader, C = Collaborator.
+
+| Team Member (Last Name, First Name) | GitHub Username | Landing Page | Frontend Web Application | Web Services y despliegue | Validación y videos |
+|---|---|---|---|---|---|
+| Santos Torres, Juan Manuel | JuanManuel312 | C | C | C | L |
+| Egocheaga Suyo, Miguel Angel | MiguelAngel0107 | C | C | L | C |
+| Gutarra Velapatiño, Sebastián | SebastianGutarra | L | L | C | C |
 
 #### 5.2.4.3 Sprint Backlog 4
 
-Pendiente: vincular historias y Engineering Tasks de 4–8 horas al tablero y registrar estado/aceptación. No son horas trabajadas.
+El objetivo es publicar y validar la versión final. Las tareas tienen entre 4 y 8 horas estimadas.
+
+| Story Id | Story Title | Task Id | Task Title | Task Description | Estimation (Hours) | Assigned To | Status |
+|---|---|---|---|---|---:|---|---|
+| US-001 | Conocer la propuesta | T4-01 | Actualizar el Landing Page | Textos finales, meta tags y video About-the-Product incrustado. | 6 | Sebastián Gutarra | To-do |
+| US-010 | Elegir idioma | T4-02 | Completar i18n y a11y | Revisar en_US y es_419, atributos ARIA, foco y contraste. | 5 | Sebastián Gutarra | To-do |
+| US-011 | Acceder según segmento | T4-03 | Conectar llamados a la acción | Dirigir cada CTA a su vista en la aplicación final e incrustar About-the-Team. | 4 | Juan Manuel Santos | To-do |
+| US-004 | Consultar obligaciones | T4-04 | Publicar vistas conectadas | Configurar la URL de la API y verificar el panel y los filtros. | 8 | Sebastián Gutarra | To-do |
+| US-005 | Registrar compra | T4-05 | Verificar compra en producción | Probar registro, validaciones y adjuntos en el entorno publicado. | 6 | Juan Manuel Santos | To-do |
+| US-006 | Registrar abono | T4-06 | Verificar abonos en producción | Probar abonos, sobreabono y concurrencia contra la API publicada. | 6 | Miguel Egocheaga | To-do |
+| TS-003 | Contrato OpenAPI | T4-07 | Desplegar Web Services | Hosting, MySQL, migraciones, secretos, CORS y salud. | 8 | Miguel Egocheaga | To-do |
+| TS-003 | Contrato OpenAPI | T4-08 | Publicar documentación | Verificar Swagger/OpenAPI y capturar interacciones con datos de muestra. | 4 | Miguel Egocheaga | To-do |
+| — | Validación | T4-09 | Entrevistas de validación | Realizar 3 a 5 sesiones por segmento y registrar heurísticas. | 8 | Juan Manuel Santos | To-do |
+| — | Entrega | T4-10 | Videos finales | Editar About-the-Product y About-the-Team y publicarlos. | 8 | Equipo | To-do |
+
+**Pendiente del equipo:** crear el tablero del Sprint 4 en Trello, Jira o YouTrack e insertar captura y URL pública.
 
 #### 5.2.4.4 Development Evidence for Sprint Review
 
-Existe un incremento técnico local de noviembre, conservado en el anexo B. Pendiente: vincular su versión y commits aceptados al sprint real; no se crea un cierre retrospectivo.
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|---|---|---|---|---|---|
+<!-- SPRINT4_COMMITS -->
+
+Al 29/11/2026 no hay commits nuevos del Sprint 4 en el repositorio público del Landing Page (su rama `develop` no registra cambios posteriores al 18/09/2026) y los repositorios de frontend y backend no están publicados.
 
 #### 5.2.4.5 Execution Evidence for Sprint Review
 
-Se conservan resultados técnicos locales existentes en el anexo B. Pendiente: recorrido grabado de Sprint Review, fecha, versión y aceptación del equipo.
+Punto de partida del sprint: sitios publicados, capturados el 29/11/2026. Corresponden a las versiones del 04/10/2026, no a la versión final.
+
+![Landing Page publicado, vista de escritorio con llamados a la acción por segmento](assets/evidence/2026-11-29/landing-desktop.png)
+
+![Landing Page publicado, vista angosta con diseño adaptable](assets/evidence/2026-11-29/landing-mobile.png)
+
+![Demostración publicada de la Web Application, resumen de obligaciones por moneda](assets/evidence/2026-11-29/app-desktop.png)
+
+**Pendiente del equipo:** capturas de la versión final y enlace al video de navegación del sprint.
 
 #### 5.2.4.6 Services Documentation Evidence for Sprint Review
 
-El backend local tiene contrato y pruebas separados del frontend. Pendiente: contrastar OpenAPI del commit de entrega e integrar consumidores reales; el anexo B delimita lo verificado.
+Los endpoints implementados se describen en [5.2.3.6](#5236-services-documentation-evidence-for-sprint-review). A la fecha no existe URL pública de documentación. **Pendiente:** tabla final con verbo, sintaxis, parámetros y ejemplo de respuesta por endpoint, URL desplegada, capturas e identificadores de commits del repositorio de Web Services.
 
 #### 5.2.4.7 Software Deployment Evidence for Sprint Review
 
-Pendiente: URL HTTPS, proveedor, versión/SHA, ejecución de despliegue y prueba de humo. Ningún build local acredita este criterio.
+| Producto | Estado al 29/11/2026 | URL | Versión |
+|---|---|---|---|
+| Landing Page | Publicado, responde HTTP 200. | [Landing Page](https://grupo-desarrollo-aplicaciones-web.github.io/creditor-landing-page/) | `gh-pages` `d347484` |
+| Frontend Web Application | Publicada como demostración sin API, responde HTTP 200. | [Web Application](https://grupo-desarrollo-aplicaciones-web.github.io/creditor-landing-page/app/) | Fuente `fd72446` |
+| Web Services | Sin despliegue. | — | — |
+
+**Pendiente:** versión final de los tres productos y capturas de los pasos de despliegue.
 
 #### 5.2.4.8 Team Collaboration Insights during Sprint
 
-Pendiente: analíticos de todos los integrantes, reflexión y revisión del equipo. No se derivan desempeño ni reuniones de los conteos de commits.
+**Pendiente:** al cierre del sprint, agregar capturas de GitHub Insights (Contributors y Commits) de cada repositorio, con la participación de los tres integrantes, y la explicación de las actividades de cada uno.
 
 ## 5.3 Validation Interviews
 
