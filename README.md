@@ -17,10 +17,10 @@
 <h3 align="center">Villafuerte Bazan, Oscar Ivan  </h3>
 
 
-<h3 align="center"> Equipo </h3>
-<h3 align="center"> Grupo 2</h3>
+<h3 align="center"> Startup </h3>
+<h3 align="center"> CREDITOR</h3>
 
-<h3 align="center"> Proyecto</h3>
+<h3 align="center"> Producto</h3>
 <h3 align="center"> CREDITOR </h3>
 
 <h3 align="center"> Integrantes </h3>
@@ -404,13 +404,13 @@ La propuesta contempla un panel de deuda consolidada, registro de compras con pr
 
 ### 1.1.2 Perfiles de integrantes del equipo
 
-Los tres perfiles y fotografías existentes se conservan. El equipo debe confirmar las descripciones y el uso de las fotografías antes de exportar la entrega; la presencia del archivo no acredita esa confirmación.
+El equipo de la startup CREDITOR está formado por tres estudiantes de Ingeniería de Software.
 
-| Integrante | Código | Perfil y responsabilidad propuesta | Fotografía existente |
+| Integrante | Código | Perfil, conocimientos y habilidades | Fotografía |
 |---|---|---|---|
-| Juan Manuel Santos Torres | u20221a371 | Estudiante de Ingeniería de Software. Aporta perspectiva de producto e interfaces web a partir de su experiencia en la operación de negocios comerciales. |<img src="assets/research/foto-juan.jpeg" alt="Juan Manuel Santos Torres, integrante" width="150">|
-| Sebastián Gutarra Velapatiño | u20241a314 | Estudiante de Ingeniería de Software. Aportó al capítulo IV Product Design en AV1 y participa en la revisión visual propuesta para TB1. | <img src="assets/research/20240110_181602.jpg" alt="Sebastián perfil de integrante" width="150"> |
-| Miguel Angel Egocheaga Suyo | u202215188 | Estudiante de Ingeniería de Software. Organiza avances locales de documentación y landing mediante GitFlow; sus aportes finales se contrastarán con el historial publicado. | <img src="assets/research/foto-miguel.jpg" alt="Miguel Angel Egocheaga Suyo, integrante" width="150"> |
+| Juan Manuel Santos Torres | u20221a371 | Estudiante de Ingeniería de Software. Conoce HTML, CSS, JavaScript, Vue y Git. Aporta visión de producto a partir de su experiencia con negocios comerciales, comunicación con usuarios, planificación de sprints y documentación. |<img src="assets/research/foto-juan.jpeg" alt="Juan Manuel Santos Torres, integrante" width="150">|
+| Sebastián Gutarra Velapatiño | u20241a314 | Estudiante de Ingeniería de Software. Conoce diseño de interfaces en Figma, HTML, CSS, JavaScript y Vue. Aporta identidad visual, wireframes, diseño adaptable, accesibilidad y atención al detalle. | <img src="assets/research/20240110_181602.jpg" alt="Sebastián perfil de integrante" width="150"> |
+| Miguel Angel Egocheaga Suyo | u202215188 | Estudiante de Ingeniería de Software. Conoce C#, ASP.NET Core, Entity Framework Core, bases de datos relacionales, Vue y GitFlow. Aporta arquitectura de software, integración, pruebas y resolución de problemas. | <img src="assets/research/foto-miguel.jpg" alt="Miguel Angel Egocheaga Suyo, integrante" width="150"> |
 
 ## 1.2 Solution Profile
 
