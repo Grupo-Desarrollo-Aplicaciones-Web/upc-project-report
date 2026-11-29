@@ -1,12 +1,12 @@
-> Vista sincronizada del [informe canónico](../README.md), corte AV2 13/11/2026. Para editar contenido, modificar README y ejecutar `python tools/report/sync_chapters.py`.
+> Vista sincronizada del [informe canónico](../README.md), Para editar contenido, modificar README y ejecutar `python tools/report/sync_chapters.py`.
 
 # Capítulo III: Requirements Specification
 
-Los requisitos conservan las historias US-001–009 e incorporan en TB2 las historias complementarias del Landing Page, identidad y servicios. El alcance técnico se contrasta con los repositorios de frontend y backend; la aceptación del equipo y la validación de valor se registran por separado. Los segmentos S1/S2 no son permisos: los roles de API son `Owner`, `FinanceAdmin` y `Viewer`.
+Los requisitos se especifican como Epics, User Stories y Technical Stories a partir del análisis del capítulo II. Los roles de la API son `Owner`, `FinanceAdmin` y `Viewer`.
 
 ## 3.1 User Stories
 
-La especificación reúne 7 Epics y 18 User Stories y Technical Stories. Las historias del Landing Page usan el rol *visitante* y las Technical Stories del RESTful API usan el rol *Developer*. Cada historia tiene criterios de aceptación con estructura Gherkin (Dado – Cuando – Entonces), en presente, tercera persona y sin detalles de interfaz. US-010, US-011, US-012 y TS-004 a TS-006 se incorporan en la preparación TB2 para cubrir internacionalización, llamados a la acción, identidad y servicios.
+La especificación reúne 7 Epics y 18 User Stories y Technical Stories. Las historias del Landing Page usan el rol *visitante* y las Technical Stories del RESTful API usan el rol *Developer*. Cada historia tiene criterios de aceptación con estructura Gherkin (Dado – Cuando – Entonces), en presente, tercera persona y sin detalles de interfaz.
 
 | Epic / Story ID | Título | Descripción | Criterios de aceptación | Relacionado con (Epic ID) |
 |---|---|---|---|---|
@@ -47,11 +47,11 @@ La especificación reúne 7 Epics y 18 User Stories y Technical Stories. Las his
 | E-05 Loans | Conservar principal y compromisos mensuales pactados. | US-009; Loan y LoanInstallment. |
 | E-06 Service Integration | Autenticación, persistencia, contratos y servicio externo. | TS-001–006; Identity, EF Core, Scalar y BCRPData. |
 | E-07 Identity and Access | Registrar el negocio y controlar el acceso. | US-012; Identity y roles. |
-| Treasury, extensión AV2 | Distinguir saldo de caja y propiedad económica. | Cuentas, movimientos, proyectos y asignaciones. No redefine US-006 como transferencia. |
+| Treasury | Distinguir saldo de caja y propiedad económica. | Cuentas, movimientos, proyectos y asignaciones. |
 
-### 3.1.2 Reglas observables del incremento AV2
+### 3.1.2 Reglas de negocio
 
-| ID | Regla | Implementación y límite |
+| ID | Regla | Descripción |
 |---|---|---|
 | R-01 | Pertenencia | BusinessId sale del principal JWT; FK compuestas y consultas por negocio. Referencias ajenas devuelven 404 o validación sin acceso al dato. |
 | R-02 | Importe | 0.01–9,999,999.99, hasta dos decimales. Purchase/Payment usan decimal; Treasury/Loans persisten centavos enteros. |
@@ -68,15 +68,13 @@ La especificación reúne 7 Epics y 18 User Stories y Technical Stories. Las his
 | R-13 | Cronograma | Cada vencimiento es firstDueOn.AddMonths(n), anclado a la primera fecha. Próximo vencimiento = primera fecha desde hoy; no significa cuota impaga ni pagada. |
 | R-14 | Permisos | Owner administra usuarios. Owner/FinanceAdmin registran operaciones. Viewer consulta; ocultar botones complementa la autorización del servidor. |
 
-Los comandos ejecutados y sus resultados se registran en [evidencia AV2](../docs/av2/estado-implementacion.md). Las pruebas automáticas no sustituyen la aceptación del equipo ni las entrevistas de validación.
-
 ## 3.2 Impact Mapping
 
 El Impact Map relaciona los objetivos de negocio con las personas que ayudan a lograrlos (Rosa, S1; Diego, S2; y el visitante), el cambio de comportamiento esperado, el entregable digital y las historias que lo producen.
 
-### 3.2.1 Objetivos SMART propuestos
+### 3.2.1 Objetivos SMART
 
-Las metas son objetivos propuestos, no resultados. El plazo se cuenta desde la publicación de la aplicación web.
+El plazo se cuenta desde la publicación de la aplicación web.
 
 | ID | Business Goal (SMART) |
 |---|---|
@@ -92,9 +90,7 @@ Las metas son objetivos propuestos, no resultados. El plazo se cuenta desde la p
 | BG-02 | Diego (S2) | Mantiene actualizados los abonos y comparte la revisión contable. | Historial de abonos y exportación filtrada. | Como administrador deseo registrar abonos para reducir el saldo con trazabilidad (US-006). Como administrador deseo exportar las obligaciones filtradas para preparar la revisión contable (US-008). |
 | BG-03 | Rosa (S1) | Explica el saldo de una compra sin recurrir a otras fuentes. | Detalle de compra con historial. | Como dueño de mype deseo revisar los movimientos de una compra para verificar cuánto falta pagar (US-007). |
 
-![Impact Map de CREDITOR: objetivos, actores, impactos, entregables e historias](../assets/tb2/impact-map.png)
-
-Elaboración propia.
+![Impact Map de CREDITOR](../assets/tb2/impact-map.png)
 
 ## 3.3 Product Backlog
 
@@ -121,8 +117,6 @@ El orden responde al valor para el negocio: primero la comprensión de la propue
 | 17 | TS-003 | Contrato OpenAPI | Como Developer deseo un contrato OpenAPI para conocer solicitudes y respuestas. | 3 | Sprint 3 |
 | 18 | TS-006 | Cotización referencial externa | Como Developer deseo consultar la cotización de BCRPData/SBS para ofrecer una referencia con su fuente. | 3 | Sprint 3 |
 
-Total: **90 SP** (Sprint 1: 12; Sprint 2: 26; Sprint 3: 50; Sprint 4: 2 SP nuevos). El Sprint 4 retoma además la publicación y validación de historias ya implementadas, según su [Sprint Backlog](../README.md#5243-sprint-backlog-4). Las estimaciones de las historias incorporadas en TB2 requieren confirmación del equipo y el estado de aceptación de cada historia se registra en su sprint.
+Total: **90 Story Points**.
 
-![Tablero del Product Backlog agrupado por sprint](../assets/tb2/product-backlog-board.png)
-
-Elaboración propia. **Pendiente:** URL pública del tablero en Trello, Jira o YouTrack.
+![Tablero del Product Backlog](../assets/tb2/product-backlog-board.png)

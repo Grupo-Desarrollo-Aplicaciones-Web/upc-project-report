@@ -1,4 +1,3 @@
 # Sprint 4
 
-Usar la misma estructura definida en [Sprint 1](sprint-01.md) y reemplazarla con la evidencia real de esta iteración.
-
+La planificación y evidencia del sprint se encuentran en el [informe principal](../../README.md#524-sprint-4).

@@ -28,14 +28,14 @@ def build(check=False):
         "06-conclusions-recommendations.md": "# Conclusiones y recomendaciones",
     }
     content = {name: section(text, title) for name, title in chapters.items()}
-    content["00-project-information.md"] = "# Información del proyecto y versiones\n\n" + section(text, "## Registro de Versiones del Informe") + "\n" + section(text, "## Project Report Collaboration Insights") + "\n" + section(text, "## A. Información académica y trazabilidad histórica")
+    content["00-project-information.md"] = "# Información del proyecto y versiones\n\n" + section(text, "## Registro de Versiones del Informe") + "\n" + section(text, "## Project Report Collaboration Insights")
     content["07-bibliography-appendices.md"] = section(text, "# Bibliografía") + "\n" + section(text, "# Anexos")
     mismatch = []
     for name, body in content.items():
         # Cross-chapter fragments stay tied to the canonical document.
         body = re.sub(r"\]\(#([^)]*)\)", r"](../README.md#\1)", body)
         body = relative_links(body)
-        note = "> Vista sincronizada del [informe canónico](../README.md), corte AV2 13/11/2026. Para editar contenido, modificar README y ejecutar `python tools/report/sync_chapters.py`.\n\n"
+        note = "> Vista sincronizada del [informe canónico](../README.md), Para editar contenido, modificar README y ejecutar `python tools/report/sync_chapters.py`.\n\n"
         expected = note + body
         target = ROOT / "docs" / name
         if not target.exists() or target.read_text(encoding="utf-8-sig") != expected:
