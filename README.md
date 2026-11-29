@@ -811,13 +811,11 @@ La síntesis final de cada segmento debe describir las tareas compartidas, difer
 
 ### 2.3.1 User Personas
 
-Rosa y Diego se conservan como nombres de referencia de los dos segmentos. Las fichas actuales son **Personas provisionales de diseño**, sin porcentajes de mercado, edad, género, marcas, emociones o conducta atribuidos a los entrevistados. Los gráficos locales son SVG declarativos preparados para revisión; **no son exportaciones UXPressia ni evidencia de investigación**. Las fichas finales del curso deben elaborarse en UXPressia después de analizar las entrevistas.
+Rosa (S1) y Diego (S2) son **proto-personas**: hipótesis de diseño construidas por el equipo a partir del problema y de los segmentos. Su perfil, objetivos y frustraciones son supuestos que deben contrastarse con las entrevistas; no representan porcentajes ni a un participante concreto. Elaboración propia.
 
-![Rosa: Persona local provisional del segmento S1](assets/research/tb1/persona-rosa-local.svg)
+![Proto-persona Rosa Vargas, dueña de mype](assets/tb2/persona-rosa.png)
 
-![Diego: Persona local provisional del segmento S2](assets/research/tb1/persona-diego-local.svg)
-
-Los PNG históricos `Rosa Vargas.png` y `Diego Gutiérrez.png` se preservan sin alteración. Sus valores de “market size 80 %” y demografía no cuentan con sustento en esta revisión y se excluyen de las fichas vigentes; no deben usarse para caracterizar el mercado o a los participantes.
+![Proto-persona Diego Gutiérrez, administrador de finanzas](assets/tb2/persona-diego.png)
 
 #### Criterios para cerrar las Personas investigadas
 
@@ -849,19 +847,19 @@ Según esta valoración inicial, ambos roles comparten alta importancia de saldo
 
 ### 2.3.3 User Journey Mapping
 
-Se representan dos recorridos **As-Is hipotéticos**, uno por Persona, para orientar la revisión de experiencias actuales. No muestran pantallas de CREDITOR ni una emoción observada. Cada etapa indica preguntas y evidencia faltante; las rutas finales deben documentarse en UXPressia y vincularse a la Persona del mismo proyecto.
+Los recorridos **As-Is** describen cómo trabajaría hoy cada proto-persona sin CREDITOR: etapas, acciones, puntos de contacto, pensamientos, emoción y oportunidades. Son hipótesis por validar. Elaboración propia.
 
-![Journey As-Is hipotético de Rosa](assets/research/tb1/journey-rosa-local.svg)
+![As-Is User Journey Map de Rosa](assets/tb2/journey-rosa.png)
 
-![Journey As-Is hipotético de Diego](assets/research/tb1/journey-diego-local.svg)
+![As-Is User Journey Map de Diego](assets/tb2/journey-diego.png)
 
 ### 2.3.4 Empathy Mapping
 
-Los dos mapas locales son guías de preguntas. “Dice”, “piensa”, “siente”, “pains” y “gains” no contienen citas fabricadas. El cierre exige reemplazar preguntas por observaciones/citas rastreables y exportar los mapas de UXPressia.
+Cada mapa coloca al centro una proto-persona y organiza lo que dice, ve, hace, escucha, piensa y siente, además de pains y gains. Las frases son supuestos de diseño, no citas de entrevistas. Elaboración propia.
 
-![Guía local de empatía para Rosa](assets/research/tb1/empathy-rosa-local.svg)
+![Empathy Map de Rosa](assets/tb2/empathy-rosa.png)
 
-![Guía local de empatía para Diego](assets/research/tb1/empathy-diego-local.svg)
+![Empathy Map de Diego](assets/tb2/empathy-diego.png)
 
 ### 2.3.5 As-Is Scenario Mapping
 
