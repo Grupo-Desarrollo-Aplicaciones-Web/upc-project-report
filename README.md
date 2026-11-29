@@ -86,7 +86,7 @@ El cotejo de las referencias Git añade aportes posteriores al corte original: *
 | Juan Manuel Santos Torres | JuanManuel312 | 61 |
 | Sebastián Gutarra Velapatiño | SebastianGutarra, Sebastián Gutarra | 54 |
 
-Los conteos no miden horas ni desempeño. **Pendiente del equipo:** capturas de GitHub Insights (Contributors y Commits) de los tres integrantes para AV2 y TB2.
+Los conteos no miden horas ni desempeño.
 
 **Analíticos de GitHub, capturados el 29/11/2026.** La gráfica Contributors de GitHub considera la rama `main`.
 
@@ -197,6 +197,7 @@ El último gráfico se genera desde `git log` de `develop` con `tools/diagrams/b
     - [4.4.3 Web Application Mock-ups](#443-web-application-mock-ups)
     - [4.4.4 Web Application User Flow Diagrams](#444-web-application-user-flow-diagrams)
       - [Cobertura de caminos alternativos del incremento TB1](#cobertura-de-caminos-alternativos-del-incremento-tb1)
+      - [User Flows con mock-ups](#user-flows-con-mock-ups)
   - [4.5 Web Applications Prototyping](#45-web-applications-prototyping)
   - [4.6 Domain-Driven Software Architecture](#46-domain-driven-software-architecture)
     - [4.6.1 Design-Level Event Storming](#461-design-level-event-storming)
@@ -2381,15 +2382,27 @@ Tablero elaborado a partir del backlog textual. **Pendiente:** URL pública en T
 
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
 |---|---|---|---|---|---|
-| upc-project-report | develop | [bbfc648](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/bbfc648) | docs(requirements): consolidate user stories, impact map and product backlog | — | 29/11/2026 |
-| upc-project-report | develop | [0dceeaf](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/0dceeaf) | docs(design): define SEO and meta tags for landing page and web application | — | 29/11/2026 |
-| upc-project-report | develop | [2f2b231](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/2f2b231) | docs(config): complete software configuration management section | — | 29/11/2026 |
-| upc-project-report | develop | [2f88a98](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/2f88a98) | docs(sprint): add sprint 4 plan and published deployment evidence | — | 29/11/2026 |
-| upc-project-report | develop | [bc505b9](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/bc505b9) | docs(validation): design validation interviews and heuristic evaluation format | — | 29/11/2026 |
-| upc-project-report | develop | [4ae7e1b](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/4ae7e1b) | docs(video): record about-the-product and about-the-team data | — | 29/11/2026 |
-| upc-project-report | develop | [9d752b8](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/9d752b8) | docs(conclusions): contrast lean ux hypotheses and add roadmap | — | 29/11/2026 |
-| upc-project-report | develop | [7200e0a](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/7200e0a) | docs(report): update cover, version log and collaboration insights | — | 29/11/2026 |
-| upc-project-report | develop | [13e9512](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/13e9512) | docs(report): add exposition videos annex, references and wording fixes | — | 29/11/2026 |
+| upc-project-report | develop | [e7d3bec](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/e7d3bec) | docs(requirements): consolidate user stories, impact map and product backlog | — | 29/11/2026 |
+| upc-project-report | develop | [90ce9bd](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/90ce9bd) | docs(design): define SEO and meta tags for landing page and web application | — | 29/11/2026 |
+| upc-project-report | develop | [5316c25](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/5316c25) | docs(config): complete software configuration management section | — | 29/11/2026 |
+| upc-project-report | develop | [b547971](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/b547971) | docs(sprint): add sprint 4 plan and published deployment evidence | — | 29/11/2026 |
+| upc-project-report | develop | [98927c2](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/98927c2) | docs(validation): design validation interviews and heuristic evaluation format | — | 29/11/2026 |
+| upc-project-report | develop | [d2a5eb5](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/d2a5eb5) | docs(video): record about-the-product and about-the-team data | — | 29/11/2026 |
+| upc-project-report | develop | [6a02327](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/6a02327) | docs(conclusions): contrast lean ux hypotheses and add roadmap | — | 29/11/2026 |
+| upc-project-report | develop | [604b088](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/604b088) | docs(report): update cover, version log and collaboration insights | — | 29/11/2026 |
+| upc-project-report | develop | [bcb067b](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/bcb067b) | docs(report): add exposition videos annex, references and wording fixes | — | 29/11/2026 |
+| upc-project-report | develop | [085c41d](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/085c41d) | docs(report): refresh table of contents and sprint 4 report commits | — | 29/11/2026 |
+| upc-project-report | develop | [ca5dd48](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/ca5dd48) | docs(report): sync chapter views and audit coverage | — | 29/11/2026 |
+| upc-project-report | develop | [abf69d6](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/abf69d6) | docs(tb2): list pending evidence for the final delivery | — | 29/11/2026 |
+| upc-project-report | develop | [77bf5b7](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/77bf5b7) | chore(export): generate tb2 report pdf with repository links | — | 29/11/2026 |
+| upc-project-report | develop | [2481320](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/2481320) | docs(ux): add proto-personas, journey maps and empathy maps | — | 29/11/2026 |
+| upc-project-report | develop | [e1985bc](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/e1985bc) | docs(requirements): add impact map and product backlog board | — | 29/11/2026 |
+| upc-project-report | develop | [b045f5b](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/b045f5b) | docs(design): add wireframes, wireflows and user flows | — | 29/11/2026 |
+| upc-project-report | develop | [50c64bb](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/50c64bb) | docs(sprint): add sprint boards | — | 29/11/2026 |
+| upc-project-report | develop | [9386482](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/9386482) | docs(team): add startup name and member profiles | — | 29/11/2026 |
+| upc-project-report | develop | [baaff46](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/baaff46) | docs(sprint): add sprint 4 minutes draft, services and collaboration evidence | — | 29/11/2026 |
+| upc-project-report | develop | [113fdcb](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/113fdcb) | docs(outcome): add tb2 contributions and commitments | — | 29/11/2026 |
+| upc-project-report | develop | [ce5588a](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/ce5588a) | docs(insights): add github collaboration analytics | — | 29/11/2026 |
 
 Al 29/11/2026 no hay commits nuevos del Sprint 4 en el repositorio público del Landing Page (su rama `develop` no registra cambios posteriores al 18/09/2026) y los repositorios de frontend y backend no están publicados.
 
