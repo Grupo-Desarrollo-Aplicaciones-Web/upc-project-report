@@ -2411,7 +2411,19 @@ Cada sesión llevará además un resumen descriptivo de las apreciaciones del pa
 
 ## 5.4 Video About-the-Product
 
-**Estado: enlace histórico aportado en main, pendiente de verificación y correspondencia con el incremento actual.** Se conserva [Video About-the-Product](https://youtu.be/LGV7hN8I4No), registrado por Juan; no se comprobó aquí su contenido, duración, disponibilidad ni autorización. Para AV2 se requiere la primera versión y para TB2 la final. El Anexo C indica 1–3 minutos, demostración de uso y al menos una opinión por segmento objetivo. Completar resumen, pauta hh:mm:ss, captura y enlaces reales de Stream y YouTube; incorporar el video en la landing de la versión entregada. Los guiones y las pruebas locales existentes no constituyen este video.
+El video presenta el modelo de negocio, las características de CREDITOR y escenas de uso a los visitantes del Landing Page y a los usuarios de la aplicación.
+
+[![Cuadro del Video About-the-Product](https://img.youtube.com/vi/LGV7hN8I4No/hqdefault.jpg)](https://youtu.be/LGV7hN8I4No)
+
+| Dato | Registro |
+|---|---|
+| Título en YouTube | Video about the product - Creditor |
+| URL de YouTube | https://youtu.be/LGV7hN8I4No |
+| Duración publicada (consultada el 29/11/2026) | 00:19:08 |
+| URL en Microsoft Stream | Pendiente |
+| Incrustado en el Landing Page | No |
+
+**Ajustes requeridos para la versión final:** reducir la duración a un rango de 1 a 3 minutos, incluir al menos un testimonio positivo de un participante de las entrevistas de validación (una opinión por segmento), publicarlo en Microsoft Stream e incrustarlo en el Landing Page.
 
 # Conclusiones y recomendaciones
 
@@ -2435,7 +2447,28 @@ Cada sesión llevará además un resumen descriptivo de las apreciaciones del pa
 
 ## Video About-the-Team
 
-**Estado: enlace histórico aportado en main, pendiente de verificación y correspondencia con AV2.** Se conserva [Video About-the-Team](https://youtu.be/RItoiUdxaiA), registrado por Juan; no se comprobó aquí su disponibilidad, duración ni contenido. Debe mostrar sesiones reales, colaboración y testimonio de cada integrante. El Anexo C sugiere cinco minutos de retrospectiva más un minuto por integrante. Completar resumen, pauta de secuencias hh:mm:ss, captura, enlaces Stream/YouTube e incorporación en landing. La mera existencia del enlace no acredita que sea la versión final requerida; los guiones de exposición no reemplazan su revisión.
+El video resume el proceso de trabajo del equipo con escenas de sesiones reales, narración y el testimonio de cada integrante sobre sus actividades, el logro del Student Outcome y las competencias desarrolladas.
+
+[![Cuadro del Video About-the-Team](https://img.youtube.com/vi/RItoiUdxaiA/hqdefault.jpg)](https://youtu.be/RItoiUdxaiA)
+
+| Dato | Registro |
+|---|---|
+| Título en YouTube | Video about the team - Creditor |
+| URL de YouTube | https://youtu.be/RItoiUdxaiA |
+| Duración publicada (consultada el 29/11/2026) | 00:02:55 |
+| URL en Microsoft Stream | Pendiente |
+| Incrustado en el Landing Page | No |
+
+**Pauta de secuencias propuesta para la versión final** (los tiempos definitivos se registran después de editar):
+
+| Inicio (hh:mm:ss) | Sección |
+|---|---|
+| 00:00:00 | Presentación de la startup y del equipo |
+| 00:00:30 | Retrospectiva grupal con escenas de trabajo (5 minutos) |
+| 00:05:30 | Testimonio de Juan Manuel Santos Torres (1 minuto) |
+| 00:06:30 | Testimonio de Miguel Angel Egocheaga Suyo (1 minuto) |
+| 00:07:30 | Testimonio de Sebastián Gutarra Velapatiño (1 minuto) |
+| 00:08:30 | Cierre |
 
 # Bibliografía
 
