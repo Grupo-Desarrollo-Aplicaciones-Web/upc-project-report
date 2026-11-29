@@ -88,6 +88,20 @@ El cotejo de las referencias Git añade aportes posteriores al corte original: *
 
 Los conteos no miden horas ni desempeño. **Pendiente del equipo:** capturas de GitHub Insights (Contributors y Commits) de los tres integrantes para AV2 y TB2.
 
+**Analíticos de GitHub, capturados el 29/11/2026.** La gráfica Contributors de GitHub considera la rama `main`.
+
+![GitHub Contributors del repositorio del informe](assets/evidence/2026-11-29/github/report-contributors.png)
+
+![GitHub: commits de Miguel Angel Egocheaga en develop](assets/evidence/2026-11-29/github/report-commits-miguel.png)
+
+![GitHub: commits de Sebastián Gutarra en develop](assets/evidence/2026-11-29/github/report-commits-sebastian.png)
+
+![GitHub: commits de Juan Manuel Santos en develop](assets/evidence/2026-11-29/github/report-commits-juan.png)
+
+![Gráfico de commits por integrante y mes en develop, generado desde el historial Git](assets/tb2/commits-by-member.png)
+
+El último gráfico se genera desde `git log` de `develop` con `tools/diagrams/build.cjs`.
+
 ## Tabla de Contenidos
 
 <!-- REPORT_TOC_START -->
