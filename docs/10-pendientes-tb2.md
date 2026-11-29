@@ -23,23 +23,25 @@ Corte: 29/11/2026. Estos puntos requieren información o actividades reales del 
 
 ## Herramientas
 
+Las fichas, mapas, wireframes, flujos y tableros ya están en el informe como imágenes de elaboración propia (`assets/tb2`, fuente en `tools/diagrams/build.cjs`). El enunciado exige las herramientas indicadas:
+
 | # | Pendiente | Herramienta |
 |---:|---|---|
-| 10 | User Personas, Journey Maps, Empathy Maps e Impact Map | UXPressia |
-| 11 | Wireframes, mock-ups y prototipo, con enlace y video | Figma |
-| 12 | Wireflows y User Flows | FigJam, Lucidchart u Overflow |
-| 13 | Product Backlog y Sprint Boards 1 a 4, con captura y URL pública | Trello, Jira o YouTrack |
+| 10 | Recrear User Personas, Journey, Empathy e Impact Maps e insertar capturas | UXPressia |
+| 11 | Wireframes, mock-ups y prototipo navegable, con enlace y video; estados de error con wireframe propio | Figma |
+| 12 | Recrear Wireflows y User Flows | FigJam, Lucidchart u Overflow |
+| 13 | Crear Product Backlog y Sprint Boards 1 a 4, con captura y URL pública | Trello, Jira o YouTrack |
 
 ## Equipo
 
 | # | Pendiente | Responsable | Sección |
 |---:|---|---|---|
-| 14 | Nombre de la startup (la carátula muestra "Grupo 2") | Equipo | Carátula |
-| 15 | Resumen de conocimientos y habilidades de cada integrante | Cada integrante | 1.1.2 |
-| 16 | Revisar Student Outcome: la tabla afirma entrevistas de validación, despliegue y pruebas con usuarios que los capítulos 5.2.3.7 y 5.3 declaran pendientes | Equipo | Student Outcome |
-| 17 | Agregar las acciones TB2 de cada integrante y las conclusiones grupales | Cada integrante | Student Outcome |
-| 18 | Acta del Sprint Planning 4: fecha, hora, asistentes; confirmar roles, tareas y velocidad | Equipo | 5.2.4.1 a 5.2.4.3 |
-| 19 | Capturas de GitHub Insights de los tres integrantes | Equipo | Collaboration Insights, 5.2.4.8 |
+| 14 | Confirmar perfiles, conocimientos y habilidades redactados como propuesta | Cada integrante | 1.1.2 |
+| 15 | Confirmar proto-personas y mapas con las entrevistas | Equipo | 2.3 |
+| 16 | Corregir el Student Outcome: las entradas AV2 afirman entrevistas de validación, despliegue y pruebas que los capítulos 5.2.3.7 y 5.3 declaran pendientes | Equipo | Student Outcome |
+| 17 | Confirmar los compromisos TB2 y reemplazarlos por acciones realizadas | Cada integrante | Student Outcome |
+| 18 | Realizar el Sprint Planning 4, completar fecha, hora y firmas del acta y confirmar roles, tareas y velocidad | Equipo | 5.2.4.1 a 5.2.4.3 |
+| 19 | Actualizar las capturas de GitHub al cierre del sprint | Equipo | Collaboration Insights, 5.2.4.8 |
 
 ## Videos y entregables
 
