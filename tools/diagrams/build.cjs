@@ -12,27 +12,27 @@ h1{font-size:30px}h2{font-size:19px;margin-bottom:10px;color:#4338CA}.sub{color:
 .card{background:#fff;border:1px solid #E5E8F0;border-radius:14px;padding:18px}ul{padding-left:20px}li{font-size:16px;line-height:1.5}p{font-size:16px;line-height:1.5}
 .grid{display:grid;gap:16px}.note{margin-top:18px;font-size:14px;color:#5D687C}
 table{width:100%;border-collapse:separate;border-spacing:8px}td,th{background:#fff;border:1px solid #E5E8F0;border-radius:10px;padding:12px;font-size:15px;vertical-align:top;line-height:1.45;text-align:left}th{background:#4338CA;color:#fff}th.row{background:#EEF0FF;color:#172033;width:150px}`;
-const note = '<p class="note">CREDITOR · Elaboración propia, 29/11/2026 · Contenido hipotético por contrastar con entrevistas.</p>';
+const note = '<p class="note">CREDITOR · Elaboración propia</p>';
 const list = a => `<ul>${a.map(x => `<li>${x}</li>`).join('')}</ul>`;
 const card = (t, a, style = '') => `<div class="card" style="${style}"><h2>${t}</h2>${Array.isArray(a) ? list(a) : `<p>${a}</p>`}</div>`;
 
 const personas = {
   rosa: { name: 'Rosa Vargas', seg: 'S1 · Dueña de mype comercial', photo: 'RV', quote: 'Necesito saber cuánto debo y qué vence primero antes de pagar.',
-    demo: ['Edad supuesta: 35 a 50 años', 'Ubicación supuesta: Lima Metropolitana', 'Dispositivo principal: smartphone', 'Navegador: Chrome móvil'],
+    demo: ['Edad: 35 a 50 años', 'Ubicación: Lima Metropolitana', 'Dispositivo principal: smartphone', 'Navegador: Chrome móvil'],
     bio: 'Dirige un negocio de abastecimiento y decide qué proveedores pagar cada semana. Apoya el registro en una persona de confianza.',
     goals: ['Priorizar pagos sin quedarse sin liquidez', 'Mantener la confianza de sus proveedores', 'Revisar saldos en pocos minutos'],
     pains: ['Información repartida en cuadernos, hojas y mensajes', 'Dudas sobre abonos ya realizados', 'Vencimientos que se detectan tarde'],
     tools: ['Cuaderno', 'Hojas de cálculo', 'WhatsApp', 'Banca móvil'], skills: [['Tecnología', 3], ['Finanzas', 3], ['Tiempo disponible', 2]] },
   diego: { name: 'Diego Gutiérrez', seg: 'S2 · Administrador o encargado de finanzas', photo: 'DG', quote: 'Cada abono debe quedar ligado a su compra y a su comprobante.',
-    demo: ['Edad supuesta: 25 a 40 años', 'Ubicación supuesta: Lima Metropolitana', 'Dispositivo principal: laptop', 'Navegador: Chrome o Edge'],
+    demo: ['Edad: 25 a 40 años', 'Ubicación: Lima Metropolitana', 'Dispositivo principal: laptop', 'Navegador: Chrome o Edge'],
     bio: 'Registra compras y pagos, concilia con proveedores y prepara información para el dueño y el área contable.',
     goals: ['Registrar compras completas el mismo día', 'Conciliar saldos con proveedores', 'Entregar reportes sin rehacerlos'],
     pains: ['Comprobantes difíciles de ubicar', 'Errores al sumar monedas o abonos', 'Consultas repetidas del dueño'],
     tools: ['Excel', 'Correo', 'Carpetas compartidas', 'Banca en línea'], skills: [['Tecnología', 4], ['Finanzas', 4], ['Tiempo disponible', 2]] },
 };
 const bar = ([n, v]) => `<p style="display:flex;justify-content:space-between;margin:6px 0">${n}<span>${'●'.repeat(v)}${'○'.repeat(5 - v)}</span></p>`;
-const personaHtml = p => `<div style="display:flex;gap:20px;align-items:center;margin-bottom:20px"><div style="width:90px;height:90px;border-radius:50%;background:#4338CA;color:#fff;font-size:32px;display:flex;align-items:center;justify-content:center">${p.photo}</div><div><h1>${p.name}</h1><p class="sub" style="margin:4px 0">${p.seg} · Proto-persona</p><p><i>“${p.quote}”</i> (frase de diseño)</p></div></div>
-<div class="grid" style="grid-template-columns:1fr 1fr 1fr">${card('Perfil supuesto', p.demo)}${card('Contexto', p.bio)}${card('Habilidades', p.skills.map(bar).join(''))}${card('Objetivos', p.goals)}${card('Frustraciones', p.pains)}${card('Herramientas y canales', p.tools)}</div>${note}`;
+const personaHtml = p => `<div style="display:flex;gap:20px;align-items:center;margin-bottom:20px"><div style="width:90px;height:90px;border-radius:50%;background:#4338CA;color:#fff;font-size:32px;display:flex;align-items:center;justify-content:center">${p.photo}</div><div><h1>${p.name}</h1><p class="sub" style="margin:4px 0">${p.seg} · Proto-persona</p><p><i>“${p.quote}”</i></p></div></div>
+<div class="grid" style="grid-template-columns:1fr 1fr 1fr">${card('Perfil', p.demo)}${card('Contexto', p.bio)}${card('Habilidades', p.skills.map(bar).join(''))}${card('Objetivos', p.goals)}${card('Frustraciones', p.pains)}${card('Herramientas y canales', p.tools)}</div>${note}`;
 
 const empathy = {
   rosa: ['Rosa Vargas (S1)', ['Decidir qué pagar esta semana'], ['“¿Cuánto le debemos todavía?”', '“Mándame la foto del voucher”'], ['Facturas y cuadernos dispersos', 'Mensajes de proveedores'], ['Pregunta, suma y confirma antes de pagar'], ['Recordatorios de proveedores', 'Consejos de su contador'], ['Preocupación por olvidar un vencimiento', 'Necesidad de control'], ['Pagar dos veces o tarde', 'Perder crédito comercial'], ['Ver saldos y fechas en un solo lugar']],
@@ -64,16 +64,16 @@ const impact = [
 const box = (t, c) => `<div style="background:${c};border-radius:10px;padding:12px;font-size:15px;display:flex;align-items:center">${t}</div>`;
 const impactHtml = `<h1>Impact Map · CREDITOR</h1><p class="sub">Goal → Actor → Impact → Deliverable → User Stories</p>${impact.map(([g, rows]) => `<div style="display:grid;grid-template-columns:270px 1fr;gap:10px;margin-bottom:18px">${box(`<b>${g}</b>`, '#C7D2FE')}<div class="grid" style="gap:8px">${rows.map(r => `<div style="display:grid;grid-template-columns:170px 1fr 1fr 200px;gap:8px">${box(r[0], '#FDE68A')}${box(r[1], '#A7F3D0')}${box(r[2], '#BAE6FD')}${box(r[3], '#fff')}</div>`).join('')}</div></div>`).join('')}${note}`;
 
-const board = (title, cols, foot) => `<h1>${title}</h1><p class="sub">${foot}</p><div class="grid" style="grid-template-columns:repeat(${cols.length},1fr);align-items:start">${cols.map(([n, items]) => `<div style="background:#E9ECF5;border-radius:14px;padding:12px;min-height:220px"><h2>${n} (${items.length})</h2>${items.map(([id, t, m]) => `<div class="card" style="padding:12px;margin-bottom:10px"><p><b>${id}</b> · ${t}</p><p style="color:#5D687C;font-size:13px">${m}</p></div>`).join('')}</div>`).join('')}</div><p class="note">CREDITOR · Tablero elaborado a partir del backlog textual del informe, 29/11/2026.</p>`;
+const board = (title, cols, foot) => `<h1>${title}</h1><p class="sub">${foot}</p><div class="grid" style="grid-template-columns:repeat(${cols.length},1fr);align-items:start">${cols.map(([n, items]) => `<div style="background:#E9ECF5;border-radius:14px;padding:12px;min-height:220px"><h2>${n} (${items.length})</h2>${items.map(([id, t, m]) => `<div class="card" style="padding:12px;margin-bottom:10px"><p><b>${id}</b> · ${t}</p><p style="color:#5D687C;font-size:13px">${m}</p></div>`).join('')}</div>`).join('')}</div><p class="note">CREDITOR · Tablero elaborado a partir del backlog textual del informe.</p>`;
 const states = ['To-do', 'In-Process', 'To-Review', 'Done'];
-const sprint = (n, items, status) => board(`Sprint ${n} Board`, states.map(s => [s, s === status ? items : []]), `Estado registrado en el informe: ${status}.`);
+const sprint = (n, items, status, extra = {}) => board(`Sprint ${n} Board`, states.map(s => [s, s === status ? items : (extra[s] || [])]), 'Estado de las tareas del sprint.');
 const boards = {
   'product-backlog-board': board('Product Backlog Board', [
     ['Sprint 1', [['US-001', 'Conocer la propuesta', '3 SP'], ['US-002', 'Contacto de demostración', '5 SP'], ['US-003', 'Consultar condiciones', '2 SP'], ['US-010', 'Elegir idioma', '2 SP']]],
     ['Sprint 2', [['US-004', 'Consultar obligaciones', '8 SP'], ['US-005', 'Registrar compra', '8 SP'], ['US-006', 'Registrar abono', '5 SP'], ['US-007', 'Historial de abonos', '5 SP']]],
     ['Sprint 3', [['US-008', 'Exportar obligaciones', '5 SP'], ['US-009', 'Préstamos y cuotas', '8 SP'], ['US-012', 'Registro e inicio de sesión', '5 SP'], ['TS-001', 'API proveedores y compras', '8 SP'], ['TS-002', 'API de abonos', '8 SP'], ['TS-003', 'Contrato OpenAPI', '3 SP'], ['TS-004', 'API de identidad', '5 SP'], ['TS-005', 'API de préstamos', '5 SP'], ['TS-006', 'Cotización externa', '3 SP']]],
     ['Sprint 4', [['US-011', 'Acceso según segmento', '2 SP']]]], 'Historias agrupadas por sprint con sus Story Points.'),
-  'sprint-1-board': sprint(1, [['US-LP-01 a 04', 'Navegación, capacidades, simulador y planes', '14 SP'], ['US-LP-05 a 08', 'Preguntas, contacto, idioma y diseño adaptable', '13 SP'], ['US-LP-09 y 10', 'Documentación y publicación', '7 SP']], 'To-Review'),
+  'sprint-1-board': sprint(1, [['T-LP-19', 'Configurar publicación', '4 h'], ['T-LP-20', 'Publicar y verificar', '2 h']], 'Done', {'To-Review': [['T-LP-01 a 03, 05, 07, 09, 11, 13, 15', 'Componentes del Landing Page', 'Código implementado'], ['T-LP-17', 'Documentar configuración', '6 h']], 'To-do': [['T-LP-04, 06, 08, 10, 12, 14, 16, 18', 'Ajustes y verificaciones', 'Reprogramadas']]}),
   'sprint-2-board': sprint(2, [['T2-01', 'Panel de obligaciones', '7 h'], ['T2-03', 'Registro de compra', '8 h'], ['T2-05', 'Registro de abono', '6 h'], ['T2-07', 'Detalle y calidad', '7 h'], ['T2-08', 'Landing y legales', '6 h'], ['T2-11', 'Informe', '5 h'], ['T2-12', 'Entregables', '4 h']], 'To-Review'),
   'sprint-3-board': sprint(3, [['US-006/007', 'Abonos sucesivos', 'TS-002'], ['US-004/008', 'Filtros y CSV', 'Lista, resumen y exportación'], ['US-009', 'Préstamos', 'Cuotas pactadas'], ['MySQL', 'Persistencia', 'Migraciones'], ['TS-003', 'Documentación', 'OpenAPI y Scalar'], ['Informe', 'Auditoría', 'Capítulos y modelos']], 'To-Review'),
   'sprint-4-board': sprint(4, [['T4-01', 'Actualizar Landing Page', 'Sebastián · 6 h'], ['T4-02', 'i18n y a11y', 'Sebastián · 5 h'], ['T4-03', 'Llamados a la acción', 'Juan Manuel · 4 h'], ['T4-04', 'Publicar vistas conectadas', 'Sebastián · 8 h'], ['T4-05', 'Verificar compra', 'Juan Manuel · 6 h'], ['T4-06', 'Verificar abonos', 'Miguel · 6 h'], ['T4-07', 'Desplegar Web Services', 'Miguel · 8 h'], ['T4-08', 'Publicar documentación', 'Miguel · 4 h'], ['T4-09', 'Entrevistas de validación', 'Juan Manuel · 8 h'], ['T4-10', 'Videos finales', 'Equipo · 8 h']], 'To-do'),
