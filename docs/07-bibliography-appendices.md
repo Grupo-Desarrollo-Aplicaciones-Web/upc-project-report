@@ -15,9 +15,19 @@ Las fuentes de competencia, planes y mercado se consultaron el 03/10/2026 en sit
 9. Universidad Peruana de Ciencias Aplicadas. (2026). *Final project statement, Applications Web, versión 1.0*. Documento del curso 1ASI0730, periodo 202620, 43 páginas. TB1 pp. 31–32, Anexos A–C pp. 37–39.
 10. Vue.js. (s. f.). *Vue documentation*. https://vuejs.org/guide/introduction.html
 11. PrimeTek. (s. f.). *PrimeVue documentation*. https://primevue.org/introduction/
-
 12. Allpatek / TerraNova. (2026). *Project report*. [Repositorio de referencia del esquema](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-report). Copia local Open-Source/allpatek-report/README.md consultada el 02/11/2026. Se reutiliza la organización documental, sin trasladar contenidos ni atribuciones de Open Source a CREDITOR.
 
+
+13. Gothelf, J., & Seiden, J. (2021). *Lean UX: Designing great products with agile teams* (3rd ed.). O’Reilly Media.
+14. Evans, E. (2003). *Domain-driven design: Tackling complexity in the heart of software*. Addison-Wesley.
+15. Schwaber, K., & Sutherland, J. (2020). *The Scrum guide*. https://scrumguides.org
+16. Driessen, V. (2010). *A successful Git branching model*. https://nvie.com/posts/a-successful-git-branching-model/
+17. Preston-Werner, T. (s. f.). *Semantic Versioning 2.0.0*. https://semver.org/
+18. Conventional Commits. (s. f.). *Conventional Commits 1.0.0*. https://www.conventionalcommits.org/en/v1.0.0/
+19. Brown, S. (s. f.). *The C4 model for visualising software architecture*. https://c4model.com/
+20. Google. (s. f.). *Google HTML/CSS style guide*. https://google.github.io/styleguide/htmlcssguide.html
+21. Google. (s. f.). *Google JavaScript style guide*. https://google.github.io/styleguide/jsguide.html
+22. Microsoft. (s. f.). *C# coding conventions*. https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/coding-conventions
 
 ### Fuentes internas de implementación y Sprint 2
 
@@ -31,15 +41,15 @@ Se conservan las fuentes adicionales incorporadas por la revisión remota: [evid
 | B Investigación | [Entrevistas y guion](../README.md#capítulo-ii-requirements-elicitation--analysis), [plantilla de codificación](../assets/research/tb1/interview-coding-template.csv). | 4 registros existentes; faltan 2 S2, consentimientos/Stream y análisis codificado. |
 | C Mapas y diseño | [Fuentes locales](../assets/research/tb1/README.md), [wireframes/flows/capturas](../assets/ux/tb1/README.md). | Propuestas locales y ejecución real; sincronización UXPressia/Figma/FigJam pendiente. |
 | D Implementación | [Pruebas, versiones y capturas](../docs/tb1/evidencia-local.md), [commits por feature](../docs/tb1/commits-locales.md). | Solo local; no deployment TB1 ni API propia. |
-| E Sprint | [Sprint 2 y sus ocho apartados](../README.md#522-sprint-2). | Preparación técnica; reunión, tablero, aceptación y analíticos del equipo pendientes. |
+| E Sprint | [Sprint 2 y sus ocho secciones](../README.md#522-sprint-2). | Preparación técnica; reunión, tablero, aceptación y analíticos del equipo pendientes. |
 | F Paquete TB1 | [Inventario de archivos](../deliverables/tb1/README.md). | Report PDF, Keynote PPTX/PDF, Performance DOCX/PDF y ZIP locales. Performance sin calificación. |
-| G Videos de Exposiciones | [Guion y tiempos](../docs/tb1/guion-exposicion.md). | Grabación MP4 y enlace privado Stream pendientes. No se sustituye con capturas. |
+| G Videos de Exposiciones | [Tabla por entrega](../README.md#g-videos-de-exposiciones). | Enlaces en Microsoft Stream por registrar. |
 | H Videos de producto/equipo | Alcance AV2. | Preparar About-the-Product/About-the-Team en su hito, sin declarar grabaciones inexistentes. |
 | I Revisión de retroalimentación | [Mejoras y pendientes por observación](../docs/tb1/feedback-resolution.md). | Diseño móvil/flujos/maquetación locales revisados; investigación, publicación y video requieren evidencia adicional. |
 
 ## A. Información académica y trazabilidad histórica
 
-Los apartados 00.x conservan la numeración y el contenido del informe anterior. Versiones e Insights fueron trasladados al inicio, siguiendo el esquema de Allpatek.
+Las secciones 00.x conservan la numeración y el contenido del informe anterior. Versiones e Insights fueron trasladados al inicio, siguiendo el esquema de Allpatek.
 
 ### 00.1 Datos académicos
 
@@ -127,7 +137,7 @@ Las tablas de commits locales son evidencia de control de versiones. Analíticos
 
 ## B. Evidencia local posterior al corte TB1: 02/11/2026
 
-Este apartado actualiza la lectura del avance real sin alterar los cortes AV1/TB1. Se inspeccionaron archivos locales ya existentes; **esta revisión documental no volvió a ejecutar las pruebas de producto**. Se conservaron copias de evidencia con [manifiesto de origen y SHA-256](../assets/evidence/2026-11-02/manifest.json). Los resultados documentan ejecución local con datos ficticios; no acreditan integración completa, validación con usuarios ni despliegue.
+Esta sección actualiza la lectura del avance real sin alterar los cortes AV1/TB1. Se inspeccionaron archivos locales ya existentes; **esta revisión documental no volvió a ejecutar las pruebas de producto**. Se conservaron copias de evidencia con [manifiesto de origen y SHA-256](../assets/evidence/2026-11-02/manifest.json). Los resultados documentan ejecución local con datos ficticios; no acreditan integración completa, validación con usuarios ni despliegue.
 
 | Producto/criterio | Evidencia existente inspeccionada | Alcance y pendiente |
 |---|---|---|
@@ -183,7 +193,7 @@ El informe se lee completo en **README.md**, con la jerarquía visual y navegaci
 | Student Outcome 5, Anexo A, p. 37 | Párrafo y tabla de tres columnas, con acciones por integrante/hito y evidencia histórica conservada. Revisión/reflexión del equipo pendientes. |
 | Needfinding, p. 12 | Capítulo II: tres registros S1 y uno S2 existentes. Para el mínimo de tres por segmento faltan dos S2 y completar la revisión, resúmenes, consentimiento, metadatos/capturas/Stream y análisis; no se equipara registro con entrevista validada. |
 | Diseño y herramientas, pp. 29–30 | Capítulo IV: artefactos locales conservados. Sincronización UXPressia/Figma pendiente donde se exige; Mermaid/PlantUML/Structurizr DSL están permitidos para arquitectura, EventStorming, UML y datos. |
-| Implementación por sprint, pp. 4–7 y 31–33 | Capítulo V conserva ocho apartados para Sprint 1/2 y reserva los ocho de Sprint 3/4 como pendientes. El backend local de noviembre tiene evidencia propia, sin cierre de sprint inventado. |
+| Implementación por sprint, pp. 4–7 y 31–33 | Capítulo V conserva ocho secciones para Sprint 1/2 y reserva los ocho de Sprint 3/4 como pendientes. El backend local de noviembre tiene evidencia propia, sin cierre de sprint inventado. |
 | Entrevistas de validación, p. 27 y Anexo D | 5.3.1–5.3.3: protocolo/registro/evaluaciones pendientes; 3–5 por segmento. Las pruebas automáticas no las sustituyen. |
 | About-the-Product / About-the-Team, pp. 28 y 39 | 5.4 y sección de conclusiones: grabaciones, testimonios y enlaces reales pendientes. |
 | Entregables e integración, pp. 2 y 31–33 | El anexo B delimita avances locales. Integración frontend/API propia y verificación del servicio tercero en el flujo final, PostgreSQL real y despliegues permanecen pendientes. |
@@ -278,7 +288,7 @@ Corte: 3 de octubre de 2026. La preparación solicitada permanece local. Para ca
 | Artefactos previos corregidos | Lean UX, entrevistas, requisitos, dominio y fuentes revisados. | Entrevistas S2, codificación, evidencia UXPressia/Figma y sesiones reales. |
 | Nueva landing | Código, legal, i18n/a11y y CTA preparados. | Publicación de versión nueva y verificación HTTPS. |
 | Primera frontend | Flujos US-004–007 y datos demo locales. | Publicación, revisión del equipo e integración API futura AV2. |
-| Sprint 2: ocho apartados | Ficha, backlog textual, commits y pruebas locales. | Acta/horario, acuerdos LACX, tablero y video navegación. |
+| Sprint 2: ocho secciones | Ficha, backlog textual, commits y pruebas locales. | Acta/horario, acuerdos LACX, tablero y video navegación. |
 | Project Report PDF | Exportación integral local. | Revisión final y contenido humano pendiente. |
 | Keynote PPTX/PDF | Presentación TB1 local. | Ensayo y validación del equipo. |
 | Performance DOCX/PDF | Formato por integrante y responsabilidades. | Team Leader y calificación/cumplimiento validados. |
@@ -321,6 +331,15 @@ En la integración final AV2 se ejecutó fetch de develop y se confirmó la refe
 
 ## F. Auditoría de coherencia AV2: 13/11/2026
 
-Se revisaron todas las secciones numeradas del documento contra el código y se mantuvo el corte histórico de las evidencias anteriores. El [barrido por sección](../docs/av2/auditoria-por-seccion.md) especifica fuente, corrección y límite para cada apartado. La [matriz del incremento](../docs/av2/estado-implementacion.md) distingue funciones conectadas, demo, API sin pantalla, resultados de prueba y pendientes. Los capítulos III–V y los diagramas AV2 son la especificación vigente; los PDF/PPTX históricos no fueron regenerados por esta revisión.
+Se revisaron todas las secciones numeradas del documento contra el código y se mantuvo el corte histórico de las evidencias anteriores. El [barrido por sección](../docs/av2/auditoria-por-seccion.md) especifica fuente, corrección y límite para cada sección. La [matriz del incremento](../docs/av2/estado-implementacion.md) distingue funciones conectadas, demo, API sin pantalla, resultados de prueba y pendientes. Los capítulos III–V y los diagramas AV2 son la especificación vigente; los PDF/PPTX históricos no fueron regenerados por esta revisión.
 
 La rama de actualización se crea desde develop y preserva `feature/report-unified-allpatek` y los aportes locales de main mediante merges. La incorporación no publica nada, no altera main y no transforma una contribución histórica en trabajo realizado por otro autor.
+
+## G. Videos de Exposiciones
+
+| Entrega | Título del video | Hipervínculo en Microsoft Stream / Clipchamp |
+|---|---|---|
+| AV1 | upc-pre-202620-1asi0730-16127-creditor-expo-av1 | Pendiente |
+| TB1 | upc-pre-202620-1asi0730-16127-creditor-expo-tb1 | Pendiente ([guion](../docs/tb1/guion-exposicion.md)) |
+| AV2 | upc-pre-202620-1asi0730-16127-creditor-expo-av2 | Pendiente |
+| TB2 | upc-pre-202620-1asi0730-16127-creditor-expo-tb2 | Pendiente |

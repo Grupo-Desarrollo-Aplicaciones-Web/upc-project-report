@@ -53,7 +53,22 @@ Compras/Purchases, Proveedores/Suppliers, Abonos/Payments, Saldo pendiente/Outst
 
 ### 4.2.3 SEO Tags and Meta Tags
 
-Los metadatos efectivos están en `index.html` y en la actualización de idioma del frontend/landing. El área autenticada no publica información de negocio en metadatos. Las URLs canonical, la indexación y el HTTPS de producción deberán validarse cuando exista un despliegue autorizado del corte actual.
+Los valores se escriben en inglés, idioma por defecto de los productos. La columna **Estado** distingue lo observado el 29/11/2026 en el sitio publicado de lo propuesto para la versión final.
+
+| Página | Tag | Valor | Estado |
+|---|---|---|---|
+| Landing Page | Title | `CREDITOR \| Accounts payable for small businesses` | Publicado |
+| Landing Page | Meta description (actual) | `Organize supplier purchases, due dates and payment records. Explore the first local CREDITOR frontend.` | Publicado |
+| Landing Page | Meta description (final) | `Organize supplier purchases, due dates and payment records for your small business with CREDITOR.` | Propuesto: retirar la referencia a una versión local |
+| Landing Page | Meta keywords | `accounts payable, suppliers, purchases, small businesses, CREDITOR` | Publicado |
+| Landing Page | Meta author | `CREDITOR team` | Publicado |
+| Web Application | Title | `CREDITOR · Accounts payable` | Publicado |
+| Web Application | Meta description (actual) | `CREDITOR local demonstration: organize supplier purchases, payments and due dates.` | Publicado |
+| Web Application | Meta description (final) | `Track supplier purchases, payments, loans and due dates in one workspace.` | Propuesto |
+| Web Application | Meta keywords | `accounts payable, payments, loans, due dates, small businesses, CREDITOR` | Propuesto: no está en la versión publicada |
+| Web Application | Meta author | `CREDITOR team` | Propuesto: no está en la versión publicada |
+
+El área autenticada no publica información del negocio en metadatos.
 
 ### 4.2.4 Searching Systems
 

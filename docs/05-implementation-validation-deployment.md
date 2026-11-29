@@ -11,27 +11,55 @@ Este capítulo registra el incremento técnico local AV2 al **13 de noviembre de
 
 ### 5.1.1 Software Development Environment Configuration
 
-| Componente | Configuración del código |
-|---|---|
-| Frontend | Vue 3, PrimeVue, Vite; dependencias exactas en package-lock.json y Node según engines. |
-| Backend | C# / ASP.NET Core, EF Core, solución Creditor.sln por capas. |
-| Base de datos | MySQL 8.4 local; PostgreSQL como proveedor de regresión, SQLite auxiliar. |
-| Contrato | OpenAPI generado y Scalar como interfaz de consulta. |
-| Pruebas | Vitest y Playwright; xUnit de dominio/API y pruebas de migración con motor real. |
-| Investigación/diseño | Artefactos locales conservados; sincronización y sesiones reales Figma/UXPressia pendientes. |
+| Actividad | Producto | Propósito en el proyecto | Ruta de acceso o descarga |
+|---|---|---|---|
+| Project Management | Trello | Product Backlog y Sprint Boards (tablero por registrar). | https://trello.com |
+| Project Management | GitHub | Organización, repositorios y colaboración. | https://github.com/Grupo-Desarrollo-Aplicaciones-Web |
+| Requirements Management | UXPressia | User Personas, Journey, Empathy e Impact Maps. | https://uxpressia.com |
+| Requirements Management | Miro / FigJam | EventStorming. | https://miro.com · https://www.figma.com/figjam/ |
+| Product UX/UI Design | Figma | Wireframes, mock-ups y prototipos. | https://www.figma.com |
+| Product UX/UI Design | Lucidchart | Wireflows, User Flows y UML. | https://www.lucidchart.com |
+| Software Architecture | Mermaid / Structurizr | Diagramas C4, clases y base de datos como código. | https://mermaid.js.org · https://structurizr.com |
+| Software Development | Git | Control de versiones. | https://git-scm.com/downloads |
+| Software Development | Visual Studio Code / WebStorm / Rider | Edición de código. | https://code.visualstudio.com · https://www.jetbrains.com |
+| Software Development | Node.js y npm | Ejecución y construcción del Landing Page y la Web Application. | https://nodejs.org |
+| Software Development | Vue 3, PrimeVue y Vite | Interfaces web con componentes Material. | https://vuejs.org · https://primevue.org · https://vite.dev |
+| Software Development | .NET SDK, ASP.NET Core y EF Core | RESTful API en C#. | https://dotnet.microsoft.com/download |
+| Software Development | MySQL 8.4 (PostgreSQL como regresión) | Persistencia relacional. | https://dev.mysql.com/downloads/ · https://www.postgresql.org/download/ |
+| Software Testing | Vitest, Playwright y xUnit | Pruebas unitarias, de navegador y de API. | https://vitest.dev · https://playwright.dev · https://xunit.net |
+| Software Documentation | OpenAPI (Swashbuckle) y Scalar | Contrato y consulta de los Web Services. | https://swagger.io/specification/ · https://scalar.com |
+| Software Documentation | Markdown y Pandoc | Informe y exportación. | https://www.markdownguide.org · https://pandoc.org |
+| Software Deployment | GitHub Pages y GitHub Actions | Publicación de sitios estáticos y automatización. | https://pages.github.com |
+| Comunicación | Google Meet, Microsoft Stream y YouTube | Reuniones y publicación de videos. | https://meet.google.com · https://www.microsoft.com/microsoft-365/microsoft-stream · https://www.youtube.com |
 
-Los scripts del backend y su README son la fuente de arranque. Ejecutarlos desde la raíz del repo o mediante su ruta absoluta evita el error de buscar `./creditor-backend` desde la carpeta personal. La variable `VITE_API_BASE_URL` debe apuntar a `/api/v1` del backend y CORS debe admitir el origen exacto de Vite. Los puertos de pruebas son distintos del entorno cotidiano.
+El código usa Vue 3 y PrimeVue con las versiones fijadas en `package-lock.json`. Los scripts del backend y su README son la fuente de arranque. La variable `VITE_API_BASE_URL` apunta a `/api/v1` del backend y CORS admite el origen exacto de la aplicación.
 
 ### 5.1.2 Source Code Management
 
-| Repositorio | Alcance | Estado de este incremento |
-|---|---|---|
-| upc-project-report | Informe, diagramas y evidencia auditada. | Feature documental integrada localmente en develop. |
-| creditor-web-app | Práctica y workspace conectado. | Features por CSV y préstamos; diseño conservado. |
-| creditor-backend | API, dominio, persistencia y pruebas. | Fix abonos, feature préstamos y feature MySQL/Scalar. |
-| creditor-landing-page | Presentación pública y CTA. | Sin cambios en esta auditoría. |
+El equipo usa Git y GitHub, en la organización [Grupo-Desarrollo-Aplicaciones-Web](https://github.com/Grupo-Desarrollo-Aplicaciones-Web).
 
-GitFlow: partir de develop, trabajar en feature/fix, validar, realizar commits lógicos con `MIguelAngelES7 <95198651+MiguelAngel0107@users.noreply.github.com>` y fusionar con `--no-ff` a develop. No se modifica main ni se publica. Los merges locales no constituyen revisión por pares. Se conservan los autores y commits previos; no se reescribe su historia. El [registro AV2](../docs/av2/estado-implementacion.md) identifica los cortes comprobados.
+| Producto | Repositorio | Estado verificado el 29/11/2026 |
+|---|---|---|
+| Informe | [upc-project-report](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report) | Público. |
+| Landing Page | [creditor-landing-page](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/creditor-landing-page) | Público; ramas `develop`, `feature/*` y `gh-pages`. |
+| Frontend Web Application | `creditor-web-app` | No figura en la organización pública: pendiente de publicar. |
+| Web Services (con pruebas unitarias y de integración) | `creditor-backend` | No figura en la organización pública: pendiente de publicar. |
+
+**GitFlow.** Se aplica el modelo de Vincent Driessen:
+
+| Rama | Origen | Nombre | Integración |
+|---|---|---|---|
+| Principal | — | `main` | Solo versiones estables. |
+| Desarrollo | `main` | `develop` | Integra el siguiente incremento. |
+| Feature | `develop` | `feature/<tema-en-ingles>` | Merge `--no-ff` a `develop`. |
+| Release | `develop` | `release/<major.minor.patch>` | Merge a `main` con tag y de vuelta a `develop`. |
+| Hotfix | `main` | `hotfix/<tema-en-ingles>` | Merge a `main` y `develop`. |
+
+**Semantic Versioning 2.0.0.** Los releases usan `vMAJOR.MINOR.PATCH`: MAJOR para cambios incompatibles, MINOR para funcionalidad compatible y PATCH para correcciones. Plan: `v0.1.0` (AV1), `v0.2.0` (TB1), `v0.3.0` (AV2) y `v1.0.0` (TB2). Los tags solo se crean sobre versiones realmente liberadas.
+
+**Conventional Commits.** Formato `tipo(alcance): descripción`, con los tipos `feat`, `fix`, `docs`, `test`, `ci` y `chore`. Ejemplo: `feat(payments): register partial payments`.
+
+La [guía de colaboración](../CONTRIBUTING.md) detalla identidad de autor y revisión. Se conserva la autoría de cada commit y no se reescribe la historia.
 
 ### 5.1.3 Source Code Style Guide & Conventions
 
@@ -46,11 +74,41 @@ GitFlow: partir de develop, trabajar en feature/fix, validar, realizar commits l
 | Cambios | Conventional Commits por unidad lógica; sin secretos ni archivos de dependencias generados. |
 | Evidencia | SHA, comando, entorno, resultado y límite de lo comprobado. |
 
+Todos los elementos se nombran en inglés. Referencias adoptadas:
+
+| Lenguaje | Convenciones principales | Referencia |
+|---|---|---|
+| HTML y CSS | Etiquetas semánticas, minúsculas, indentación de 2 espacios, clases `kebab-case`, atributos `alt` y ARIA. | Google HTML/CSS Style Guide; HTML Style Guide and Coding Conventions |
+| JavaScript | `camelCase` para variables y funciones, `PascalCase` para clases, módulos ES. | Google JavaScript Style Guide; MDN JavaScript guidelines |
+| Vue | Componentes `PascalCase` de varias palabras, props tipadas, `key` en listas. | Vue Style Guide |
+| C# y ASP.NET Core | `PascalCase` para tipos y miembros públicos, `camelCase` para locales, sufijo `Async`. | C# Coding Conventions; ASP.NET Core Engineering Guidelines |
+| Gherkin | Un comportamiento por escenario, tercera persona, sin detalles de interfaz. | Gherkin Conventions for Readable Specifications |
+
 ### 5.1.4 Software Deployment Configuration
 
-`npm run build` produce archivos estáticos de la SPA. ASP.NET Core necesita proceso servidor y MySQL necesita instancia de base de datos; GitHub Pages por sí solo no ejecuta ninguno de esos dos servicios. Scalar documenta la API, no sustituye su alojamiento. Los secretos se configuran fuera del repositorio y el contenido privado requiere almacenamiento persistente.
+**Landing Page y demostración web (GitHub Pages).**
 
-El alcance solicitado permanece local. La publicación histórica de la landing AV1 corresponde al commit cf734ff y su registro previo; no se interpreta como despliegue de la aplicación/API actuales. Para una entrega con deployment deberán registrarse por separado URL HTTPS de frontend/API, commit, health, CORS, migraciones y pruebas posteriores al despliegue.
+1. Clonar `creditor-landing-page` y trabajar en una rama feature.
+2. Ejecutar `npm ci` y `npm run build`; el resultado queda en `dist/`.
+3. Publicar el contenido construido. La versión vigente se sirve en [https://grupo-desarrollo-aplicaciones-web.github.io/creditor-landing-page/](https://grupo-desarrollo-aplicaciones-web.github.io/creditor-landing-page/) y la aplicación en [https://grupo-desarrollo-aplicaciones-web.github.io/creditor-landing-page/app/](https://grupo-desarrollo-aplicaciones-web.github.io/creditor-landing-page/app/); [deployment.json](https://grupo-desarrollo-aplicaciones-web.github.io/creditor-landing-page/deployment.json) registra las versiones de origen.
+4. El workflow `deploy.yml` de la rama `develop` automatiza la construcción y publicación del Landing Page ante cada push.
+5. Verificar respuesta HTTP 200, navegación, idiomas y llamados a la acción.
+
+**Frontend Web Application conectada.**
+
+1. Definir `VITE_API_BASE_URL` con la URL HTTPS de la API terminada en `/api/v1`.
+2. Ejecutar `npm ci`, las pruebas y `npm run build`.
+3. Publicar `dist/` en un hosting estático y verificar inicio de sesión y operaciones contra la API.
+
+**Web Services (ASP.NET Core y MySQL).**
+
+1. Aprovisionar un servicio con runtime .NET y una instancia MySQL administrada.
+2. Configurar como variables secretas la cadena de conexión, la clave JWT, los orígenes CORS y la ruta persistente de archivos. Los secretos no se guardan en el repositorio.
+3. Ejecutar `dotnet publish -c Release` y desplegar el resultado.
+4. Aplicar las migraciones de EF Core para MySQL.
+5. Verificar `/health/live`, `/health/ready`, `/swagger/v1/swagger.json` y `/scalar/v1`.
+
+GitHub Pages no ejecuta ASP.NET Core ni MySQL; el despliegue de los Web Services requiere un proveedor adicional, todavía por elegir.
 
 ## 5.2 Landing Page, Services & Applications Implementation
 
@@ -694,7 +752,7 @@ La frontend utiliza un repositorio de datos local de demostración. La separaci�
 | POST `/api/v1/purchases/{purchaseId}/payments` | Registrar abono y actualizar saldo de forma atómica. | 201; 404 compra inaccesible; 422 sobreabono. | Diseño, TS-002 pendiente. |
 | OpenAPI | Describir autenticación, parámetros, schemas y respuestas reales. | Contrato concordante con servicio ejecutado. | TS-003 pendiente. |
 
-Fuente: [Technical Stories](../README.md#331-technical-stories). El proveedor debe pertenecer a la organización; la compra conserva moneda PEN/USD, referencia, descripción, importe y fechas. El abono hereda la moneda y no supera el saldo. Los errores HTTP son objetivos del diseño; las validaciones del navegador no equivalen a respuestas ejecutadas del backend.
+Fuente: [Technical Stories](../README.md#31-user-stories). El proveedor debe pertenecer a la organización; la compra conserva moneda PEN/USD, referencia, descripción, importe y fechas. El abono hereda la moneda y no supera el saldo. Los errores HTTP son objetivos del diseño; las validaciones del navegador no equivalen a respuestas ejecutadas del backend.
 
 #### 5.2.2.7 Software Deployment Evidence for Sprint Review
 
@@ -705,6 +763,8 @@ Fuente: [Technical Stories](../README.md#331-technical-stories). El proveedor de
 | Frontend TB1 | Repositorio local creditor-web-app | Build y previsualización local; sin remoto ni deployment. |
 
 El usuario debe publicar las dos versiones para cumplir el criterio de TB1 del curso. Esa acción fue excluida de la preparación actual y no se presenta como pendiente técnico resuelto.
+
+**Actualización verificada el 29/11/2026.** La rama `gh-pages` (commit `d347484`) publica el Landing Page y una demostración de la Web Application en [https://grupo-desarrollo-aplicaciones-web.github.io/creditor-landing-page/app/](https://grupo-desarrollo-aplicaciones-web.github.io/creditor-landing-page/app/). El archivo [deployment.json](https://grupo-desarrollo-aplicaciones-web.github.io/creditor-landing-page/deployment.json) registra fecha 04/10/2026, fuente del Landing Page `e26fddd`, fuente de la aplicación `fd72446` y modo de datos en `localStorage` del navegador. Corresponde a una demostración sin Web Services propios.
 
 #### 5.2.2.8 Team Collaboration Insights during Sprint
 
@@ -732,7 +792,7 @@ Pendientes del equipo: validar LACX, registrar reuniones/tablero, completar inve
 
 ### 5.2.3 Sprint 3
 
-**Estado: incremento técnico local preparado para revisión AV2.** Las pruebas de código no acreditan una reunión, aceptación del sprint ni despliegue. Se conserva esa separación en los ocho apartados.
+**Estado: incremento técnico local preparado para revisión AV2.** Las pruebas de código no acreditan una reunión, aceptación del sprint ni despliegue. Se conserva esa separación en los ocho secciones.
 
 #### 5.2.3.1 Sprint Planning 3
 
@@ -758,6 +818,17 @@ Este inventario registra bloques realizados; no inventa duración ni horas traba
 #### 5.2.3.4 Development Evidence for Sprint Review
 
 Los commits por repositorio, rama y usuario se registran en [evidencia AV2](../docs/av2/estado-implementacion.md). La feature del informe conserva los commits de la rama unificada local y las aportaciones de main antes de corregir el contenido. Las referencias remotas ya guardadas se usan como antecedentes; no hubo push ni reescritura de autores.
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|---|---|---|---|---|---|
+| upc-project-report | develop | [835b48f](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/835b48f) | docs(report): add current US005 credit purchase evidence | — | 02/11/2026 |
+| upc-project-report | develop | [e089708](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/e089708) | docs(report): align AV2 chapters and diagrams with connected application | — | 13/11/2026 |
+| upc-project-report | develop | [251ced8](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/251ced8) | fix(report): validate chapter views and export canonical source once | — | 13/11/2026 |
+| upc-project-report | develop | [5c81372](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/5c81372) | docs(av2): record verified MySQL PostgreSQL Scalar and browser evidence | — | 13/11/2026 |
+| upc-project-report | main | [8745dc2](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/8745dc2) | docs: add ABET Student Outcome 5 section | — | 13/11/2026 |
+| upc-project-report | main | [6c3a8b4](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/6c3a8b4) | ci(report): auto-sync chapter views before export | — | 13/11/2026 |
+
+Los commits de `creditor-web-app` y `creditor-backend` de este sprint se agregarán cuando esos repositorios se publiquen en la organización.
 
 #### 5.2.3.5 Execution Evidence for Sprint Review
 
@@ -793,39 +864,99 @@ Se preservó la identidad de los commits, las ramas por alcance y el historial d
 
 ### 5.2.4 Sprint 4
 
-**Estado: pendiente de documentación y aceptación del sprint TB2.** El código local posterior no permite afirmar por sí solo que este sprint ocurrió o fue aceptado.
+**Estado al 29/11/2026: sprint planificado, sin cierre.** La planificación, las asignaciones y las estimaciones de esta sección son una propuesta que el equipo debe confirmar. La evidencia incluida es la verificable en los repositorios y sitios publicados.
 
 #### 5.2.4.1 Sprint Planning 4
 
-Pendiente: fecha, duración, asistentes, revisión/retrospectiva previa y Sprint Goal aprobados. No se reconstruyen actas ni velocidad.
+| Sprint # | Sprint 4 |
+|---|---|
+| **Sprint Planning Background** | |
+| Date | Por registrar. |
+| Time | Por registrar. |
+| Location | Google Meet (propuesto). |
+| Prepared By | Santos Torres, Juan Manuel. |
+| Attendees (to planning meeting) | Por registrar. Convocados: Santos Torres, Juan Manuel / Egocheaga Suyo, Miguel Angel / Gutarra Velapatiño, Sebastián. |
+| Sprint 3 Review Summary | Incremento técnico local: abonos sucesivos, filtros y CSV, préstamos, MySQL y documentación con Scalar, con pruebas registradas. Sin despliegue de Web Services ni aceptación registrada del Product Owner. |
+| Sprint 3 Retrospective Summary | Reunión no registrada. Oportunidades observadas en los repositorios: publicar frontend y backend en la organización, revisar mediante Pull Requests y registrar actas y tablero. |
+| **Sprint Goal & User Stories** | |
+| Sprint 4 Goal | *Our focus is on* publicar la versión final de CREDITOR, desde el Landing Page hasta la aplicación conectada con sus servicios. *We believe it delivers* acceso en línea para registrar compras y revisar obligaciones *to* dueños y administradores de mypes. *This will be confirmed when* un participante de cada segmento complete desde las URL públicas el registro de una compra, un abono y la consulta de saldo. |
+| Sprint 4 Velocity | 31 Story Points (propuesto; sin velocidad histórica aceptada). |
+| Sum of Story Points | 31: US-001 (3), US-004 (8), US-005 (8), US-006 (5), US-010 (2), US-011 (2), TS-003 (3). |
 
 #### 5.2.4.2 Aspect Leaders and Collaborators
 
-Pendiente: acordar líderes y colaboradores por aspecto con los tres integrantes. La autoría técnica existente se conserva; no se inventan asignaciones.
+Los aspectos del Sprint 4 son Landing Page, Frontend Web Application, Web Services y despliegue, y validación con videos. L = Leader, C = Collaborator.
+
+| Team Member (Last Name, First Name) | GitHub Username | Landing Page | Frontend Web Application | Web Services y despliegue | Validación y videos |
+|---|---|---|---|---|---|
+| Santos Torres, Juan Manuel | JuanManuel312 | C | C | C | L |
+| Egocheaga Suyo, Miguel Angel | MiguelAngel0107 | C | C | L | C |
+| Gutarra Velapatiño, Sebastián | SebastianGutarra | L | L | C | C |
 
 #### 5.2.4.3 Sprint Backlog 4
 
-Pendiente: vincular historias y Engineering Tasks de 4–8 horas al tablero y registrar estado/aceptación. No son horas trabajadas.
+El objetivo es publicar y validar la versión final. Las tareas tienen entre 4 y 8 horas estimadas.
+
+| Story Id | Story Title | Task Id | Task Title | Task Description | Estimation (Hours) | Assigned To | Status |
+|---|---|---|---|---|---:|---|---|
+| US-001 | Conocer la propuesta | T4-01 | Actualizar el Landing Page | Textos finales, meta tags y video About-the-Product incrustado. | 6 | Sebastián Gutarra | To-do |
+| US-010 | Elegir idioma | T4-02 | Completar i18n y a11y | Revisar en_US y es_419, atributos ARIA, foco y contraste. | 5 | Sebastián Gutarra | To-do |
+| US-011 | Acceder según segmento | T4-03 | Conectar llamados a la acción | Dirigir cada CTA a su vista en la aplicación final e incrustar About-the-Team. | 4 | Juan Manuel Santos | To-do |
+| US-004 | Consultar obligaciones | T4-04 | Publicar vistas conectadas | Configurar la URL de la API y verificar el panel y los filtros. | 8 | Sebastián Gutarra | To-do |
+| US-005 | Registrar compra | T4-05 | Verificar compra en producción | Probar registro, validaciones y adjuntos en el entorno publicado. | 6 | Juan Manuel Santos | To-do |
+| US-006 | Registrar abono | T4-06 | Verificar abonos en producción | Probar abonos, sobreabono y concurrencia contra la API publicada. | 6 | Miguel Egocheaga | To-do |
+| TS-003 | Contrato OpenAPI | T4-07 | Desplegar Web Services | Hosting, MySQL, migraciones, secretos, CORS y salud. | 8 | Miguel Egocheaga | To-do |
+| TS-003 | Contrato OpenAPI | T4-08 | Publicar documentación | Verificar Swagger/OpenAPI y capturar interacciones con datos de muestra. | 4 | Miguel Egocheaga | To-do |
+| — | Validación | T4-09 | Entrevistas de validación | Realizar 3 a 5 sesiones por segmento y registrar heurísticas. | 8 | Juan Manuel Santos | To-do |
+| — | Entrega | T4-10 | Videos finales | Editar About-the-Product y About-the-Team y publicarlos. | 8 | Equipo | To-do |
+
+**Pendiente del equipo:** crear el tablero del Sprint 4 en Trello, Jira o YouTrack e insertar captura y URL pública.
 
 #### 5.2.4.4 Development Evidence for Sprint Review
 
-Existe un incremento técnico local de noviembre, conservado en el anexo B. Pendiente: vincular su versión y commits aceptados al sprint real; no se crea un cierre retrospectivo.
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|---|---|---|---|---|---|
+| upc-project-report | develop | [bbfc648](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/bbfc648) | docs(requirements): consolidate user stories, impact map and product backlog | — | 29/11/2026 |
+| upc-project-report | develop | [0dceeaf](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/0dceeaf) | docs(design): define SEO and meta tags for landing page and web application | — | 29/11/2026 |
+| upc-project-report | develop | [2f2b231](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/2f2b231) | docs(config): complete software configuration management section | — | 29/11/2026 |
+| upc-project-report | develop | [2f88a98](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/2f88a98) | docs(sprint): add sprint 4 plan and published deployment evidence | — | 29/11/2026 |
+| upc-project-report | develop | [bc505b9](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/bc505b9) | docs(validation): design validation interviews and heuristic evaluation format | — | 29/11/2026 |
+| upc-project-report | develop | [4ae7e1b](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/4ae7e1b) | docs(video): record about-the-product and about-the-team data | — | 29/11/2026 |
+| upc-project-report | develop | [9d752b8](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/9d752b8) | docs(conclusions): contrast lean ux hypotheses and add roadmap | — | 29/11/2026 |
+| upc-project-report | develop | [7200e0a](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/7200e0a) | docs(report): update cover, version log and collaboration insights | — | 29/11/2026 |
+| upc-project-report | develop | [13e9512](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/13e9512) | docs(report): add exposition videos annex, references and wording fixes | — | 29/11/2026 |
+
+Al 29/11/2026 no hay commits nuevos del Sprint 4 en el repositorio público del Landing Page (su rama `develop` no registra cambios posteriores al 18/09/2026) y los repositorios de frontend y backend no están publicados.
 
 #### 5.2.4.5 Execution Evidence for Sprint Review
 
-Se conservan resultados técnicos locales existentes en el anexo B. Pendiente: recorrido grabado de Sprint Review, fecha, versión y aceptación del equipo.
+Punto de partida del sprint: sitios publicados, capturados el 29/11/2026. Corresponden a las versiones del 04/10/2026, no a la versión final.
+
+![Landing Page publicado, vista de escritorio con llamados a la acción por segmento](../assets/evidence/2026-11-29/landing-desktop.png)
+
+![Landing Page publicado, vista angosta con diseño adaptable](../assets/evidence/2026-11-29/landing-mobile.png)
+
+![Demostración publicada de la Web Application, resumen de obligaciones por moneda](../assets/evidence/2026-11-29/app-desktop.png)
+
+**Pendiente del equipo:** capturas de la versión final y enlace al video de navegación del sprint.
 
 #### 5.2.4.6 Services Documentation Evidence for Sprint Review
 
-El backend local tiene contrato y pruebas separados del frontend. Pendiente: contrastar OpenAPI del commit de entrega e integrar consumidores reales; el anexo B delimita lo verificado.
+Los endpoints implementados se describen en [5.2.3.6](../README.md#5236-services-documentation-evidence-for-sprint-review). A la fecha no existe URL pública de documentación. **Pendiente:** tabla final con verbo, sintaxis, parámetros y ejemplo de respuesta por endpoint, URL desplegada, capturas e identificadores de commits del repositorio de Web Services.
 
 #### 5.2.4.7 Software Deployment Evidence for Sprint Review
 
-Pendiente: URL HTTPS, proveedor, versión/SHA, ejecución de despliegue y prueba de humo. Ningún build local acredita este criterio.
+| Producto | Estado al 29/11/2026 | URL | Versión |
+|---|---|---|---|
+| Landing Page | Publicado, responde HTTP 200. | [Landing Page](https://grupo-desarrollo-aplicaciones-web.github.io/creditor-landing-page/) | `gh-pages` `d347484` |
+| Frontend Web Application | Publicada como demostración sin API, responde HTTP 200. | [Web Application](https://grupo-desarrollo-aplicaciones-web.github.io/creditor-landing-page/app/) | Fuente `fd72446` |
+| Web Services | Sin despliegue. | — | — |
+
+**Pendiente:** versión final de los tres productos y capturas de los pasos de despliegue.
 
 #### 5.2.4.8 Team Collaboration Insights during Sprint
 
-Pendiente: analíticos de todos los integrantes, reflexión y revisión del equipo. No se derivan desempeño ni reuniones de los conteos de commits.
+**Pendiente:** al cierre del sprint, agregar capturas de GitHub Insights (Contributors y Commits) de cada repositorio, con la participación de los tres integrantes, y la explicación de las actividades de cada uno.
 
 ## 5.3 Validation Interviews
 
@@ -833,16 +964,88 @@ Pendiente: analíticos de todos los integrantes, reflexión y revisión del equi
 
 ### 5.3.1 Diseño de entrevistas
 
-Protocolo por completar y revisar con el equipo: consentimiento, perfil y segmento, tareas sobre la versión identificada, preguntas de comprensión, observación de errores y cierre. Evaluar navegación, compra/abono, lectura de moneda/saldo y recuperación de errores con usuarios objetivo. Registrar hallazgos contra las heurísticas del Anexo D, sin asignar resultados ni porcentajes antes de observarlos.
+Cada sesión dura de 20 a 30 minutos, se graba con consentimiento y usa datos ficticios. Se requieren de 3 a 5 participantes por segmento. El participante usa el [Landing Page](https://grupo-desarrollo-aplicaciones-web.github.io/creditor-landing-page/) y la aplicación, pensando en voz alta; el moderador no guía la solución.
+
+| Momento | Actividad | Duración |
+|---|---|---:|
+| Apertura | Consentimiento, perfil (nombre, edad, distrito, rol, dispositivo y navegador). | 3 min |
+| Landing Page | Explicar con sus palabras qué ofrece el producto, a quién se dirige y elegir el llamado a la acción que le corresponde. | 5 min |
+| Aplicación | Realizar las tareas de su segmento. | 15 min |
+| Cierre | Utilidad percibida, dificultades y mejoras. | 5 min |
+
+| Segmento | Tareas | User flows evaluados |
+|---|---|---|
+| S1: dueños de mypes | 1. Identificar cuánto debe por moneda. 2. Encontrar el próximo vencimiento. 3. Explicar el saldo de una compra con abonos. 4. Revisar las cuotas de un préstamo (en la versión conectada). | Consulta de obligaciones, historial de abonos y préstamos. |
+| S2: administradores o finanzas | 1. Registrar un proveedor y una compra a crédito. 2. Registrar un abono parcial. 3. Corregir un sobreabono. 4. Filtrar y exportar obligaciones (en la versión conectada). | Registro de compra, abono, error y exportación. |
+
+Preguntas de cierre para ambos segmentos:
+
+1. ¿Qué fue lo más fácil y lo más difícil?
+2. ¿Qué significa para usted el saldo mostrado y de dónde sale?
+3. ¿Qué información le faltó para decidir un pago?
+4. ¿Cómo lo hace hoy y en qué cambiaría su trabajo usar CREDITOR?
+5. Del 1 al 5, ¿qué tan probable es que lo use cada semana? ¿Por qué?
+
+Por tarea se registra: completada sin ayuda, con ayuda o no completada; tiempo; errores; y cita breve.
 
 ### 5.3.2 Registro de entrevistas
 
-Pendiente: nombre, edad, distrito, segmento, captura representativa, enlace privado Stream, inicio hh:mm:ss, duración y resumen por participante. El registro final consolidará el MP4 de entrevistas con los cortes indicados por el curso; no se sustituyen con guiones o capturas técnicas. No se han inventado participantes ni grabaciones.
+**Estado: sesiones pendientes de realizar.**
+
+| Código | Segmento | Nombres y apellidos | Edad / Distrito | Captura | URL en Microsoft Stream | Inicio / Duración |
+|---|---|---|---|---|---|---|
+| V-S1-01 | S1 | Pendiente | — | — | — | — |
+| V-S1-02 | S1 | Pendiente | — | — | — | — |
+| V-S1-03 | S1 | Pendiente | — | — | — | — |
+| V-S2-01 | S2 | Pendiente | — | — | — | — |
+| V-S2-02 | S2 | Pendiente | — | — | — | — |
+| V-S2-03 | S2 | Pendiente | — | — | — | — |
+
+Cada sesión llevará además un resumen descriptivo de las apreciaciones del participante sobre las tareas asignadas.
 
 ### 5.3.3 Evaluaciones según heurísticas
 
-Pendiente: observación, heurística, severidad justificada, evidencia temporal, cambio propuesto y verificación posterior por hallazgo. El análisis debe separar resultados por segmento y distinguir problemas detectados de mejoras todavía propuestas. No existe una evaluación heurística final ejecutada que esta reorganización pueda declarar aprobada.
+**UX Heuristics & Principles Evaluation (Usability – Inclusive Design – Information Architecture)**
+
+| Campo | Registro |
+|---|---|
+| Carrera | Ingeniería de Software |
+| Curso | Aplicaciones Web |
+| Sección | 16127 |
+| Profesor | Villafuerte Bazán, Oscar Iván |
+| Auditor | Grupo 2 – CREDITOR |
+| Cliente(s) | Participantes de las sesiones de validación (por registrar) |
+| Sitio o app a evaluar | CREDITOR: Landing Page y Web Application |
+
+**Tareas a evaluar:** comprender la propuesta y elegir un llamado a la acción; consultar obligaciones; registrar proveedor y compra; registrar un abono; revisar historial; exportar obligaciones; consultar préstamos. **No incluidas:** administración de usuarios, tesorería, cotización externa y suscripciones.
+
+| Nivel | Escala de severidad |
+|---:|---|
+| 1 | Problema superficial: se supera con facilidad u ocurre con muy poca frecuencia. |
+| 2 | Problema menor: más frecuente o algo más difícil de superar; prioridad baja. |
+| 3 | Problema mayor: frecuente o los usuarios no logran resolverlo; prioridad alta. |
+| 4 | Problema muy grave: impide continuar; debe corregirse antes del lanzamiento. |
+
+**Tabla resumen** (se completa con los hallazgos observados):
+
+| # | Problema | Escala de severidad | Heurística o principio violado |
+|---:|---|---:|---|
+| 1 | Pendiente de las sesiones | — | — |
+
+**Descripción de problemas.** Cada hallazgo incluirá: título, severidad, heurística violada, descripción, captura de pantalla y recomendación.
 
 ## 5.4 Video About-the-Product
 
-**Estado: enlace histórico aportado en main, pendiente de verificación y correspondencia con el incremento actual.** Se conserva [Video About-the-Product](https://youtu.be/LGV7hN8I4No), registrado por Juan; no se comprobó aquí su contenido, duración, disponibilidad ni autorización. Para AV2 se requiere la primera versión y para TB2 la final. El Anexo C indica 1–3 minutos, demostración de uso y al menos una opinión por segmento objetivo. Completar resumen, pauta hh:mm:ss, captura y enlaces reales de Stream y YouTube; incorporar el video en la landing de la versión entregada. Los guiones y las pruebas locales existentes no constituyen este video.
+El video presenta el modelo de negocio, las características de CREDITOR y escenas de uso a los visitantes del Landing Page y a los usuarios de la aplicación.
+
+[![Cuadro del Video About-the-Product](https://img.youtube.com/vi/LGV7hN8I4No/hqdefault.jpg)](https://youtu.be/LGV7hN8I4No)
+
+| Dato | Registro |
+|---|---|
+| Título en YouTube | Video about the product - Creditor |
+| URL de YouTube | https://youtu.be/LGV7hN8I4No |
+| Duración publicada (consultada el 29/11/2026) | 00:19:08 |
+| URL en Microsoft Stream | Pendiente |
+| Incrustado en el Landing Page | No |
+
+**Ajustes requeridos para la versión final:** reducir la duración a un rango de 1 a 3 minutos, incluir al menos un testimonio positivo de un participante de las entrevistas de validación (una opinión por segmento), publicarlo en Microsoft Stream e incrustarlo en el Landing Page.

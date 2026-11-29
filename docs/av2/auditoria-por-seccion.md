@@ -47,13 +47,9 @@ El informe conserva los cortes históricos, aclara qué cambia y no sustituye do
 | 2.5 Ubiquitous Language | Nombres/clases de Domain y contratos. | Añade BusinessId, efectivo/titular/dueño, cuotas explícitas y cotización. | Pago de cuota y amortización no implementados. |
 | 3.1 User Stories | Contratos, dominio y matriz funcional. | Actualizado al incremento conectado. | Aceptación de historias pendiente. |
 | 3.1.1 Epics y To-Be Scenario Mapping | Contextos Domain y frontend. | Epics mapeados a agregados reales; extensión Treasury explicitada. | Aprobación de alcance por equipo. |
-| 3.1.2 Functional User Stories | Controllers y adapters del frontend. | Historias US-004–009 actualizadas y límites de cada una declarados. | Aceptación funcional y pruebas de valor no se presumen. |
-| 3.1.3 Reglas observables del incremento AV2 | Validadores, Money, Loan, Purchase, Identity y Queries. | Reglas R-01–14 describen moneda, fechas, seguridad, CSV y cuotas. | Pruebas cubren escenarios declarados; no garantía universal. |
-| 3.1.4 Acceptance Criteria | Tests PurchasePayment/Loan/Obligation y connected workspace. | Criterios secuenciales, concurrencia, CSV y préstamo rastreables. | Resultado definitivo solo tras ejecutar suite correspondiente. |
 | 3.2 Impact Mapping | Impact Map y objetivos SMART propuestos. | Mantiene impactos esperados separados de implementación. | Piloto/mediciones pendientes. |
 | 3.2.1 Objetivos SMART propuestos | Impact Map y objetivos SMART propuestos. | Mantiene impactos esperados separados de implementación. | Piloto/mediciones pendientes. |
 | 3.3 Product Backlog | Git features, contratos y backlog histórico. | Estados técnicos To-Review actualizados sin inventar horas ni aceptación. | Tablero externo y revisión real. |
-| 3.3.1 Technical Stories | Git features, contratos y backlog histórico. | Estados técnicos To-Review actualizados sin inventar horas ni aceptación. | Tablero externo y revisión real. |
 | 4.1 Style Guidelines | Fuentes del diseño y código. | Distingue diseño histórico y arquitectura vigente. | Validación visual/usuarios externa pendiente. |
 | 4.1.1 General Style Guidelines | src/styles.css y docs/FINANCIAL_DEMO.md del frontend. | Corrige paleta documental a índigo #4338CA y tokens existentes. | No se cambia el diseño del producto. |
 | 4.1.2 Web Style Guidelines | Vue/PrimeVue, i18n y tests de UI. | Distingue idioma preferido de idioma del contexto de prueba. | A11y observada en pruebas no equivale a certificación completa. |
@@ -128,6 +124,7 @@ El informe conserva los cortes históricos, aclara qué cambia y no sustituye do
 | 5.3.2 Registro de entrevistas | Registro de validación disponible. | No se inventan personas ni sesiones. | Videos, tareas, tiempos y hallazgos auténticos. |
 | 5.3.3 Evaluaciones según heurísticas | Protocolo heurístico y UI actual. | Inspección técnica no se presenta como evaluación final con usuarios. | Severidad justificada, evidencia y retest. |
 | 5.4 Video About-the-Product | Enlace About-the-Product aportado por Juan en main. | Enlace preservado con estado no revalidado. | Confirmar duración/contenido/Stream y correspondencia AV2. |
+| 3.1.2 Reglas observables del incremento AV2 | Enunciado del trabajo final y repositorios, 29/11/2026. | Sección reorganizada en la preparación TB2. | Confirmación del equipo. |
 | 00.1 Datos académicos | Historial Git y artefactos de AV1/TB1; versiones locales main/develop/feature unificada. | Conservadas identidades y contribuciones históricas; nuevo incremento con identidad de Miguel. | Falta revisión/aceptación y evidencia humana actual; commits no demuestran horas o sesiones. |
 | 00.2 Integrantes e identidades de Git | Historial Git y artefactos de AV1/TB1; versiones locales main/develop/feature unificada. | Conservadas identidades y contribuciones históricas; nuevo incremento con identidad de Miguel. | Falta revisión/aceptación y evidencia humana actual; commits no demuestran horas o sesiones. |
 | 00.4 Resumen de aportes por integrante | Historial Git y artefactos de AV1/TB1; versiones locales main/develop/feature unificada. | Conservadas identidades y contribuciones históricas; nuevo incremento con identidad de Miguel. | Falta revisión/aceptación y evidencia humana actual; commits no demuestran horas o sesiones. |

@@ -19,6 +19,8 @@
 | Revisión documental TB1 en referencia remota | 03–04/10/2026 | Sebastián Gutarra Velapatiño y Juan Manuel Santos Torres, según objetos Git. | Sebastián incorporó la captura de prototipado (`d1e6ddc`) y su explicación (`4e2fa6e`); Juan amplió la documentación de Sprint 2 (`957dd47`). Estos aportes documentales no acreditan implementación ni revisión por pares. | [Cotejo de referencias](../README.md#e-reconciliación-de-las-versiones-local-y-remota). |
 | Reorganización documental local | 02/11/2026 | Preparación asistida solicitada por Miguel Angel Egocheaga Suyo; revisión del equipo pendiente. | Informe unificado con el esquema de Allpatek, índice interno de cuatro niveles y contraste con el enunciado de Aplicaciones Web; conserva los cortes históricos y añade evidencia local de noviembre. Sin nueva release ni publicación. | [Control documental](../README.md#c-control-de-integridad-y-correspondencia-con-el-enunciado). |
 | Revisión técnica y documental AV2 | 13/11/2026 | Miguel Angel Egocheaga Suyo, identidad Git configurada. | Abonos sucesivos, filtros compartidos de lista/resumen/CSV, préstamos con cuotas pactadas, transición a MySQL, documentación Scalar y auditoría de correspondencia. | [Matriz de implementación y evidencia](../docs/av2/estado-implementacion.md). Preparación local: no equivale a release, despliegue o aceptación académica. |
+| 0.10 | 13/11/2026 | Juan Manuel Santos Torres | Consolidación en `main` y actualización de la sección Student Outcome 5. | [`8745dc2`](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/8745dc2), [`6c3a8b4`](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/6c3a8b4) |
+| 0.11, preparación TB2 | 29/11/2026 | Juan Manuel Santos Torres (preparación asistida) | User Stories en cuadro único, Impact Mapping, Product Backlog, SEO, configuración de software, Sprint 4 planificado, diseño de validación, videos, conclusiones, anexos y bibliografía. | [Historial de `develop`](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commits/develop) |
 
 ## Project Report Collaboration Insights
 
@@ -38,9 +40,19 @@ La presente reorganización conserva las atribuciones del corte AV1 y de la prep
 
 El cotejo de las referencias Git añade aportes posteriores al corte original: **Sebastián** incorporó la captura de prototipado y su explicación (`d1e6ddc`, `4e2fa6e`, 03/10); **Juan** amplió la documentación de Sprint 2 (`957dd47`, 04/10). Se reconoce el alcance documental comprobado, sin convertirlo en autoría del código ni en aprobación por pares. Las secciones históricas que indican que esos aportes aún no estaban confirmados conservan su fecha original y se complementan con este registro.
 
+**Entrega TB2 (corte 29/11/2026).** La preparación consolida en `develop` los cambios que solo estaban en `main` y completa secciones del informe con commits por bloque. Commits sin merges acumulados en `main` y `develop` antes de esta preparación, según `git shortlog`:
+
+| Integrante | Identidades Git | Commits |
+|---|---|---:|
+| Miguel Angel Egocheaga Suyo | MIguelAngelES7, Miguel Angel | 81 |
+| Juan Manuel Santos Torres | JuanManuel312 | 61 |
+| Sebastián Gutarra Velapatiño | SebastianGutarra, Sebastián Gutarra | 54 |
+
+Los conteos no miden horas ni desempeño. **Pendiente del equipo:** capturas de GitHub Insights (Contributors y Commits) de los tres integrantes para AV2 y TB2.
+
 ## A. Información académica y trazabilidad histórica
 
-Los apartados 00.x conservan la numeración y el contenido del informe anterior. Versiones e Insights fueron trasladados al inicio, siguiendo el esquema de Allpatek.
+Las secciones 00.x conservan la numeración y el contenido del informe anterior. Versiones e Insights fueron trasladados al inicio, siguiendo el esquema de Allpatek.
 
 ### 00.1 Datos académicos
 
