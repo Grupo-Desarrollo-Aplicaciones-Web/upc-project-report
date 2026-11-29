@@ -21,6 +21,7 @@
 | Revisión técnica y documental AV2 | 13/11/2026 | Miguel Angel Egocheaga Suyo, identidad Git configurada. | Abonos sucesivos, filtros compartidos de lista/resumen/CSV, préstamos con cuotas pactadas, transición a MySQL, documentación Scalar y auditoría de correspondencia. | [Matriz de implementación y evidencia](../docs/av2/estado-implementacion.md). Preparación local: no equivale a release, despliegue o aceptación académica. |
 | 0.10 | 13/11/2026 | Juan Manuel Santos Torres | Consolidación en `main` y actualización de la sección Student Outcome 5. | [`8745dc2`](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/8745dc2), [`6c3a8b4`](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/6c3a8b4) |
 | 0.11, preparación TB2 | 29/11/2026 | Juan Manuel Santos Torres (preparación asistida) | User Stories en cuadro único, Impact Mapping, Product Backlog, SEO, configuración de software, Sprint 4 planificado, diseño de validación, videos, conclusiones, anexos y bibliografía. | [Historial de `develop`](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commits/develop) |
+| 0.12, preparación TB2 | 29/11/2026 | Juan Manuel Santos Torres (preparación asistida) | Proto-personas, mapas, wireframes, flujos, tableros, perfiles, acta en borrador, Student Outcome TB2 y analíticos de GitHub. | [Historial de `develop`](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commits/develop) |
 
 ## Project Report Collaboration Insights
 
@@ -48,7 +49,21 @@ El cotejo de las referencias Git añade aportes posteriores al corte original: *
 | Juan Manuel Santos Torres | JuanManuel312 | 61 |
 | Sebastián Gutarra Velapatiño | SebastianGutarra, Sebastián Gutarra | 54 |
 
-Los conteos no miden horas ni desempeño. **Pendiente del equipo:** capturas de GitHub Insights (Contributors y Commits) de los tres integrantes para AV2 y TB2.
+Los conteos no miden horas ni desempeño.
+
+**Analíticos de GitHub, capturados el 29/11/2026.** La gráfica Contributors de GitHub considera la rama `main`.
+
+![GitHub Contributors del repositorio del informe](../assets/evidence/2026-11-29/github/report-contributors.png)
+
+![GitHub: commits de Miguel Angel Egocheaga en develop](../assets/evidence/2026-11-29/github/report-commits-miguel.png)
+
+![GitHub: commits de Sebastián Gutarra en develop](../assets/evidence/2026-11-29/github/report-commits-sebastian.png)
+
+![GitHub: commits de Juan Manuel Santos en develop](../assets/evidence/2026-11-29/github/report-commits-juan.png)
+
+![Gráfico de commits por integrante y mes en develop, generado desde el historial Git](../assets/tb2/commits-by-member.png)
+
+El último gráfico se genera desde `git log` de `develop` con `tools/diagrams/build.cjs`.
 
 ## A. Información académica y trazabilidad histórica
 

@@ -330,6 +330,10 @@ Los tiempos son una estimación académica reconstruida, no una declaración de 
 
 Las pruebas y el registro de cierre determinarán qué historias se aceptan. La velocidad se calculará sumando únicamente los SP de historias aceptadas según la Definition of Done.
 
+![Tablero del Sprint 1](../assets/tb2/sprint-1-board.png)
+
+Tablero elaborado a partir del backlog textual. **Pendiente:** URL pública en Trello, Jira o YouTrack.
+
 #### 5.2.1.4 Development Evidence for Sprint Review
 
 **Evidencias disponibles**
@@ -600,6 +604,10 @@ La revisión de la rúbrica agrupa las subtareas originales en **siete Engineeri
 
 Los SHA de landing/frontend proceden del inventario local y no se presentan como commits remotos comprobados. Los SP y las horas son estimaciones distintas: **26 SP** para cuatro historias de frontend y **43 horas propuestas** para siete tareas agrupadas, procedentes de las doce subtareas originales e incluyendo trabajos adicionales.
 
+![Tablero del Sprint 2](../assets/tb2/sprint-2-board.png)
+
+Tablero elaborado a partir del backlog textual. **Pendiente:** URL pública en Trello, Jira o YouTrack.
+
 #### 5.2.2.4 Development Evidence for Sprint Review
 
 La tabla completa de commits se guarda en [commits locales](../docs/tb1/commits-locales.md). Se genera desde Git con repositorio, feature, hash, mensaje, cuerpo, fecha y autor. Los hashes de nuevos commits permanecen locales y pueden revisarse con git show.
@@ -815,6 +823,10 @@ Los nuevos commits utilizan la identidad Git de Miguel por instrucción del prop
 
 Este inventario registra bloques realizados; no inventa duración ni horas trabajadas. La descomposición en Engineering Tasks de 4–8 h, responsables acordados y estado del tablero académico debe confirmarse con el equipo. [Ficha Sprint 3](../docs/sprints/sprint-03.md).
 
+![Tablero del Sprint 3](../assets/tb2/sprint-3-board.png)
+
+Tablero elaborado a partir del backlog textual. **Pendiente:** URL pública en Trello, Jira o YouTrack.
+
 #### 5.2.3.4 Development Evidence for Sprint Review
 
 Los commits por repositorio, rama y usuario se registran en [evidencia AV2](../docs/av2/estado-implementacion.md). La feature del informe conserva los commits de la rama unificada local y las aportaciones de main antes de corregir el contenido. Las referencias remotas ya guardadas se usan como antecedentes; no hubo push ni reescritura de autores.
@@ -883,6 +895,18 @@ Se preservó la identidad de los commits, las ramas por alcance y el historial d
 | Sprint 4 Velocity | 31 Story Points (propuesto; sin velocidad histórica aceptada). |
 | Sum of Story Points | 31: US-001 (3), US-004 (8), US-005 (8), US-006 (5), US-010 (2), US-011 (2), TS-003 (3). |
 
+**Acta de Sprint Planning 4 — borrador por aprobar**
+
+| Campo | Contenido |
+|---|---|
+| Fecha y hora | Por completar al realizar la reunión. |
+| Moderador | Santos Torres, Juan Manuel (propuesto). |
+| Asistentes y firmas | Juan Manuel Santos: ______ · Miguel Angel Egocheaga: ______ · Sebastián Gutarra: ______ |
+| Agenda | 1. Revisión del Sprint 3. 2. Sprint Goal. 3. Selección de historias. 4. Tareas y responsables. 5. Definition of Done. |
+| Acuerdos propuestos | Publicar Web Services y aplicación conectada; asumir las tareas T4-01 a T4-10 según el Sprint Backlog; integrar mediante feature branches y Pull Requests revisados por otro integrante. |
+| Definition of Done propuesta | Criterios de aceptación verificados, pruebas aprobadas, versión publicada, documentación actualizada y revisión de un compañero. |
+| Seguimiento propuesto | Dos reuniones de sincronización por semana por Google Meet. |
+
 #### 5.2.4.2 Aspect Leaders and Collaborators
 
 Los aspectos del Sprint 4 son Landing Page, Frontend Web Application, Web Services y despliegue, y validación con videos. L = Leader, C = Collaborator.
@@ -910,21 +934,35 @@ El objetivo es publicar y validar la versión final. Las tareas tienen entre 4 y
 | — | Validación | T4-09 | Entrevistas de validación | Realizar 3 a 5 sesiones por segmento y registrar heurísticas. | 8 | Juan Manuel Santos | To-do |
 | — | Entrega | T4-10 | Videos finales | Editar About-the-Product y About-the-Team y publicarlos. | 8 | Equipo | To-do |
 
-**Pendiente del equipo:** crear el tablero del Sprint 4 en Trello, Jira o YouTrack e insertar captura y URL pública.
+![Tablero del Sprint 4](../assets/tb2/sprint-4-board.png)
+
+Tablero elaborado a partir del backlog textual. **Pendiente:** URL pública en Trello, Jira o YouTrack.
 
 #### 5.2.4.4 Development Evidence for Sprint Review
 
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
 |---|---|---|---|---|---|
-| upc-project-report | develop | [bbfc648](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/bbfc648) | docs(requirements): consolidate user stories, impact map and product backlog | — | 29/11/2026 |
-| upc-project-report | develop | [0dceeaf](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/0dceeaf) | docs(design): define SEO and meta tags for landing page and web application | — | 29/11/2026 |
-| upc-project-report | develop | [2f2b231](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/2f2b231) | docs(config): complete software configuration management section | — | 29/11/2026 |
-| upc-project-report | develop | [2f88a98](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/2f88a98) | docs(sprint): add sprint 4 plan and published deployment evidence | — | 29/11/2026 |
-| upc-project-report | develop | [bc505b9](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/bc505b9) | docs(validation): design validation interviews and heuristic evaluation format | — | 29/11/2026 |
-| upc-project-report | develop | [4ae7e1b](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/4ae7e1b) | docs(video): record about-the-product and about-the-team data | — | 29/11/2026 |
-| upc-project-report | develop | [9d752b8](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/9d752b8) | docs(conclusions): contrast lean ux hypotheses and add roadmap | — | 29/11/2026 |
-| upc-project-report | develop | [7200e0a](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/7200e0a) | docs(report): update cover, version log and collaboration insights | — | 29/11/2026 |
-| upc-project-report | develop | [13e9512](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/13e9512) | docs(report): add exposition videos annex, references and wording fixes | — | 29/11/2026 |
+| upc-project-report | develop | [e7d3bec](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/e7d3bec) | docs(requirements): consolidate user stories, impact map and product backlog | — | 29/11/2026 |
+| upc-project-report | develop | [90ce9bd](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/90ce9bd) | docs(design): define SEO and meta tags for landing page and web application | — | 29/11/2026 |
+| upc-project-report | develop | [5316c25](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/5316c25) | docs(config): complete software configuration management section | — | 29/11/2026 |
+| upc-project-report | develop | [b547971](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/b547971) | docs(sprint): add sprint 4 plan and published deployment evidence | — | 29/11/2026 |
+| upc-project-report | develop | [98927c2](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/98927c2) | docs(validation): design validation interviews and heuristic evaluation format | — | 29/11/2026 |
+| upc-project-report | develop | [d2a5eb5](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/d2a5eb5) | docs(video): record about-the-product and about-the-team data | — | 29/11/2026 |
+| upc-project-report | develop | [6a02327](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/6a02327) | docs(conclusions): contrast lean ux hypotheses and add roadmap | — | 29/11/2026 |
+| upc-project-report | develop | [604b088](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/604b088) | docs(report): update cover, version log and collaboration insights | — | 29/11/2026 |
+| upc-project-report | develop | [bcb067b](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/bcb067b) | docs(report): add exposition videos annex, references and wording fixes | — | 29/11/2026 |
+| upc-project-report | develop | [085c41d](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/085c41d) | docs(report): refresh table of contents and sprint 4 report commits | — | 29/11/2026 |
+| upc-project-report | develop | [ca5dd48](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/ca5dd48) | docs(report): sync chapter views and audit coverage | — | 29/11/2026 |
+| upc-project-report | develop | [abf69d6](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/abf69d6) | docs(tb2): list pending evidence for the final delivery | — | 29/11/2026 |
+| upc-project-report | develop | [77bf5b7](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/77bf5b7) | chore(export): generate tb2 report pdf with repository links | — | 29/11/2026 |
+| upc-project-report | develop | [2481320](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/2481320) | docs(ux): add proto-personas, journey maps and empathy maps | — | 29/11/2026 |
+| upc-project-report | develop | [e1985bc](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/e1985bc) | docs(requirements): add impact map and product backlog board | — | 29/11/2026 |
+| upc-project-report | develop | [b045f5b](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/b045f5b) | docs(design): add wireframes, wireflows and user flows | — | 29/11/2026 |
+| upc-project-report | develop | [50c64bb](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/50c64bb) | docs(sprint): add sprint boards | — | 29/11/2026 |
+| upc-project-report | develop | [9386482](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/9386482) | docs(team): add startup name and member profiles | — | 29/11/2026 |
+| upc-project-report | develop | [baaff46](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/baaff46) | docs(sprint): add sprint 4 minutes draft, services and collaboration evidence | — | 29/11/2026 |
+| upc-project-report | develop | [113fdcb](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/113fdcb) | docs(outcome): add tb2 contributions and commitments | — | 29/11/2026 |
+| upc-project-report | develop | [ce5588a](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/ce5588a) | docs(insights): add github collaboration analytics | — | 29/11/2026 |
 
 Al 29/11/2026 no hay commits nuevos del Sprint 4 en el repositorio público del Landing Page (su rama `develop` no registra cambios posteriores al 18/09/2026) y los repositorios de frontend y backend no están publicados.
 
@@ -942,7 +980,30 @@ Punto de partida del sprint: sitios publicados, capturados el 29/11/2026. Corres
 
 #### 5.2.4.6 Services Documentation Evidence for Sprint Review
 
-Los endpoints implementados se describen en [5.2.3.6](../README.md#5236-services-documentation-evidence-for-sprint-review). A la fecha no existe URL pública de documentación. **Pendiente:** tabla final con verbo, sintaxis, parámetros y ejemplo de respuesta por endpoint, URL desplegada, capturas e identificadores de commits del repositorio de Web Services.
+Contrato implementado a la fecha de corte del Sprint 3, base de la documentación del Sprint 4.
+
+| Verbo HTTP | Sintaxis | Parámetros | Respuesta |
+|---|---|---|---|
+| POST | `/api/v1/auth/register` | Datos del negocio y del usuario | Crea el negocio y su usuario Owner (201). |
+| POST | `/api/v1/auth/login` | Credenciales | Entrega el token de acceso (200). |
+| GET | `/api/v1/auth/me` | Token | Identidad del usuario (200). |
+| POST | `/api/v1/users` | Datos del miembro; solo Owner | Crea un miembro (201). |
+| GET, POST | `/api/v1/suppliers` | Datos del proveedor al registrar | Lista o registra proveedores. |
+| GET, POST | `/api/v1/purchases` | Filtros de consulta o datos de la compra | Lista paginada (200) o compra creada (201). |
+| GET | `/api/v1/purchases/{id}` | id | Detalle y saldo de la compra. |
+| GET | `/api/v1/purchases/summary` | Filtros | Totales por moneda. |
+| GET | `/api/v1/purchases/export` | Filtros | Archivo CSV de la selección. |
+| GET, POST | `/api/v1/purchases/{id}/payments` | id; importe, fecha y nota | Historial o abono creado (201). |
+| GET, POST | `/api/v1/loans` | Principal, moneda, tasa opcional y cuotas | Lista o préstamo creado (201). |
+| GET | `/api/v1/loans/{id}` | id | Cronograma del préstamo. |
+| GET | `/api/v1/exchange-rates/reference` | — | Cotización referencial con su fuente. |
+| GET | `/health/live, /health/ready` | — | Estado del servicio y de la base de datos. |
+
+Errores: 400 solicitud mal formada, 401 sin sesión, 403 rol no admitido, 404 dato inaccesible, 409 conflicto y 422 regla de dominio, según el endpoint.
+
+![Documentación de préstamos en Scalar, ejecución local del 13/11/2026](../assets/evidence/2026-11-13/scalar-loans.png)
+
+**Pendiente:** URL desplegada, ejemplos de respuesta y commits del repositorio de Web Services.
 
 #### 5.2.4.7 Software Deployment Evidence for Sprint Review
 
@@ -956,7 +1017,19 @@ Los endpoints implementados se describen en [5.2.3.6](../README.md#5236-services
 
 #### 5.2.4.8 Team Collaboration Insights during Sprint
 
-**Pendiente:** al cierre del sprint, agregar capturas de GitHub Insights (Contributors y Commits) de cada repositorio, con la participación de los tres integrantes, y la explicación de las actividades de cada uno.
+Capturas tomadas de GitHub el 29/11/2026. En el Sprint 4 la actividad pública corresponde al informe; el Landing Page no registra commits nuevos y los repositorios de frontend y backend no están publicados.
+
+![GitHub: commits de Juan Manuel Santos en develop del informe](../assets/evidence/2026-11-29/github/report-commits-juan.png)
+
+![GitHub: contributors del Landing Page](../assets/evidence/2026-11-29/github/landing-contributors.png)
+
+![GitHub: commits del Landing Page](../assets/evidence/2026-11-29/github/landing-commits.png)
+
+| Integrante | Actividad del Sprint 4 observada al 29/11/2026 |
+|---|---|
+| Juan Manuel Santos Torres | Actualización del informe en `develop` (preparación asistida). |
+| Miguel Angel Egocheaga Suyo | Sin commits públicos nuevos en este corte. |
+| Sebastián Gutarra Velapatiño | Sin commits públicos nuevos en este corte. |
 
 ## 5.3 Validation Interviews
 
