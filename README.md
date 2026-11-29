@@ -2320,6 +2320,18 @@ Se preservó la identidad de los commits, las ramas por alcance y el historial d
 | Sprint 4 Velocity | 31 Story Points (propuesto; sin velocidad histórica aceptada). |
 | Sum of Story Points | 31: US-001 (3), US-004 (8), US-005 (8), US-006 (5), US-010 (2), US-011 (2), TS-003 (3). |
 
+**Acta de Sprint Planning 4 — borrador por aprobar**
+
+| Campo | Contenido |
+|---|---|
+| Fecha y hora | Por completar al realizar la reunión. |
+| Moderador | Santos Torres, Juan Manuel (propuesto). |
+| Asistentes y firmas | Juan Manuel Santos: ______ · Miguel Angel Egocheaga: ______ · Sebastián Gutarra: ______ |
+| Agenda | 1. Revisión del Sprint 3. 2. Sprint Goal. 3. Selección de historias. 4. Tareas y responsables. 5. Definition of Done. |
+| Acuerdos propuestos | Publicar Web Services y aplicación conectada; asumir las tareas T4-01 a T4-10 según el Sprint Backlog; integrar mediante feature branches y Pull Requests revisados por otro integrante. |
+| Definition of Done propuesta | Criterios de aceptación verificados, pruebas aprobadas, versión publicada, documentación actualizada y revisión de un compañero. |
+| Seguimiento propuesto | Dos reuniones de sincronización por semana por Google Meet. |
+
 #### 5.2.4.2 Aspect Leaders and Collaborators
 
 Los aspectos del Sprint 4 son Landing Page, Frontend Web Application, Web Services y despliegue, y validación con videos. L = Leader, C = Collaborator.
@@ -2381,7 +2393,30 @@ Punto de partida del sprint: sitios publicados, capturados el 29/11/2026. Corres
 
 #### 5.2.4.6 Services Documentation Evidence for Sprint Review
 
-Los endpoints implementados se describen en [5.2.3.6](#5236-services-documentation-evidence-for-sprint-review). A la fecha no existe URL pública de documentación. **Pendiente:** tabla final con verbo, sintaxis, parámetros y ejemplo de respuesta por endpoint, URL desplegada, capturas e identificadores de commits del repositorio de Web Services.
+Contrato implementado a la fecha de corte del Sprint 3, base de la documentación del Sprint 4.
+
+| Verbo HTTP | Sintaxis | Parámetros | Respuesta |
+|---|---|---|---|
+| POST | `/api/v1/auth/register` | Datos del negocio y del usuario | Crea el negocio y su usuario Owner (201). |
+| POST | `/api/v1/auth/login` | Credenciales | Entrega el token de acceso (200). |
+| GET | `/api/v1/auth/me` | Token | Identidad del usuario (200). |
+| POST | `/api/v1/users` | Datos del miembro; solo Owner | Crea un miembro (201). |
+| GET, POST | `/api/v1/suppliers` | Datos del proveedor al registrar | Lista o registra proveedores. |
+| GET, POST | `/api/v1/purchases` | Filtros de consulta o datos de la compra | Lista paginada (200) o compra creada (201). |
+| GET | `/api/v1/purchases/{id}` | id | Detalle y saldo de la compra. |
+| GET | `/api/v1/purchases/summary` | Filtros | Totales por moneda. |
+| GET | `/api/v1/purchases/export` | Filtros | Archivo CSV de la selección. |
+| GET, POST | `/api/v1/purchases/{id}/payments` | id; importe, fecha y nota | Historial o abono creado (201). |
+| GET, POST | `/api/v1/loans` | Principal, moneda, tasa opcional y cuotas | Lista o préstamo creado (201). |
+| GET | `/api/v1/loans/{id}` | id | Cronograma del préstamo. |
+| GET | `/api/v1/exchange-rates/reference` | — | Cotización referencial con su fuente. |
+| GET | `/health/live, /health/ready` | — | Estado del servicio y de la base de datos. |
+
+Errores: 400 solicitud mal formada, 401 sin sesión, 403 rol no admitido, 404 dato inaccesible, 409 conflicto y 422 regla de dominio, según el endpoint.
+
+![Documentación de préstamos en Scalar, ejecución local del 13/11/2026](assets/evidence/2026-11-13/scalar-loans.png)
+
+**Pendiente:** URL desplegada, ejemplos de respuesta y commits del repositorio de Web Services.
 
 #### 5.2.4.7 Software Deployment Evidence for Sprint Review
 
@@ -2395,7 +2430,19 @@ Los endpoints implementados se describen en [5.2.3.6](#5236-services-documentati
 
 #### 5.2.4.8 Team Collaboration Insights during Sprint
 
-**Pendiente:** al cierre del sprint, agregar capturas de GitHub Insights (Contributors y Commits) de cada repositorio, con la participación de los tres integrantes, y la explicación de las actividades de cada uno.
+Capturas tomadas de GitHub el 29/11/2026. En el Sprint 4 la actividad pública corresponde al informe; el Landing Page no registra commits nuevos y los repositorios de frontend y backend no están publicados.
+
+![GitHub: commits de Juan Manuel Santos en develop del informe](assets/evidence/2026-11-29/github/report-commits-juan.png)
+
+![GitHub: contributors del Landing Page](assets/evidence/2026-11-29/github/landing-contributors.png)
+
+![GitHub: commits del Landing Page](assets/evidence/2026-11-29/github/landing-commits.png)
+
+| Integrante | Actividad del Sprint 4 observada al 29/11/2026 |
+|---|---|
+| Juan Manuel Santos Torres | Actualización del informe en `develop` (preparación asistida). |
+| Miguel Angel Egocheaga Suyo | Sin commits públicos nuevos en este corte. |
+| Sebastián Gutarra Velapatiño | Sin commits públicos nuevos en este corte. |
 
 ## 5.3 Validation Interviews
 
