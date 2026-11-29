@@ -1123,8 +1123,8 @@ El equipo usa Git y GitHub, en la organización [Grupo-Desarrollo-Aplicaciones-W
 |---|---|
 | Informe | [upc-project-report](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report) |
 | Landing Page | [creditor-landing-page](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/creditor-landing-page) |
-| Frontend Web Application | `creditor-web-app` |
-| Web Services y pruebas | `creditor-backend` |
+| Frontend Web Application | [creditor-web-app](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/creditor-web-app) |
+| Web Services y pruebas | [creditor-backend](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/creditor-backend) |
 
 **GitFlow.** Se aplica el modelo de Vincent Driessen:
 
@@ -1485,6 +1485,27 @@ El objetivo fue completar abonos, filtros, préstamos, persistencia y documentac
 | upc-project-report | develop | [5c81372](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/5c81372) | docs(av2): record verified MySQL PostgreSQL Scalar and browser evidence | — | 13/11/2026 |
 | upc-project-report | main | [8745dc2](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/8745dc2) | docs: add ABET Student Outcome 5 section | — | 13/11/2026 |
 | upc-project-report | main | [6c3a8b4](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/upc-project-report/commit/6c3a8b4) | ci(report): auto-sync chapter views before export | — | 13/11/2026 |
+| creditor-web-app | develop | [226c07a](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/creditor-web-app/commit/226c07a) | feat(demo): add merchant workflows and account statements | — | 09/11/2026 |
+| creditor-web-app | develop | [89b6cee](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/creditor-web-app/commit/89b6cee) | refactor(frontend): organize financial models into domain contexts | — | 09/11/2026 |
+| creditor-web-app | develop | [569ede8](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/creditor-web-app/commit/569ede8) | feat(identity): connect Vue sessions to ASP.NET Core | — | 09/11/2026 |
+| creditor-web-app | develop | [a93d9f2](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/creditor-web-app/commit/a93d9f2) | feat(payables): register suppliers purchases and payments via REST | — | 09/11/2026 |
+| creditor-web-app | develop | [bc4e024](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/creditor-web-app/commit/bc4e024) | feat(treasury): connect cash accounts movements and fund allocations | — | 09/11/2026 |
+| creditor-web-app | develop | [8956a7e](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/creditor-web-app/commit/8956a7e) | refactor(frontend): share translations and domain values across contexts | — | 09/11/2026 |
+| creditor-web-app | develop | [d6149dd](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/creditor-web-app/commit/d6149dd) | test(workspace): verify connected payable and treasury workflows in the browser | — | 09/11/2026 |
+| creditor-web-app | develop | [9f786a7](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/creditor-web-app/commit/9f786a7) | fix(workspace): restore the established CREDITOR interface | — | 09/11/2026 |
+| creditor-web-app | develop | [b4fbc26](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/creditor-web-app/commit/b4fbc26) | feat(payables): apply obligation filters to totals and CSV | — | 13/11/2026 |
+| creditor-web-app | develop | [7596d0e](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/creditor-web-app/commit/7596d0e) | feat(loans): connect agreed monthly schedules to the API | — | 13/11/2026 |
+| creditor-web-app | develop | [6103f29](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/creditor-web-app/commit/6103f29) | test(integration): verify filtered settlement and database-backed workflows | — | 13/11/2026 |
+| creditor-backend | develop | [c9cbdc6](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/creditor-backend/commit/c9cbdc6) | feat(domain): model payable aggregates and treasury ledger | — | 09/11/2026 |
+| creditor-backend | develop | [9e6605f](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/creditor-backend/commit/9e6605f) | test(migrations): exercise PostgreSQL upgrades with synthetic data | — | 09/11/2026 |
+| creditor-backend | develop | [a46ce87](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/creditor-backend/commit/a46ce87) | test(migrations): preserve demo balances across PostgreSQL upgrades | — | 09/11/2026 |
+| creditor-backend | develop | [343c30a](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/creditor-backend/commit/343c30a) | feat(workspace): start Vue and ASP.NET Core together locally | — | 09/11/2026 |
+| creditor-backend | develop | [f3e8520](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/creditor-backend/commit/f3e8520) | fix(payments): insert each new payment explicitly | — | 09/11/2026 |
+| creditor-backend | develop | [ecd82db](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/creditor-backend/commit/ecd82db) | feat(loans): persist agreed monthly loan schedules | — | 13/11/2026 |
+| creditor-backend | develop | [c9c7815](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/creditor-backend/commit/c9c7815) | feat(persistence): migrate the local workspace to MySQL | — | 13/11/2026 |
+| creditor-backend | develop | [1482b10](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/creditor-backend/commit/1482b10) | feat(docs): expose Scalar and document loan contracts | — | 13/11/2026 |
+| creditor-backend | develop | [3024610](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/creditor-backend/commit/3024610) | fix(persistence): preserve reference semantics across MySQL migration | — | 13/11/2026 |
+| creditor-backend | develop | [31a7f90](https://github.com/Grupo-Desarrollo-Aplicaciones-Web/creditor-backend/commit/31a7f90) | feat(dev): add managed local MySQL startup scripts | — | 13/11/2026 |
 
 #### 5.2.3.5 Execution Evidence for Sprint Review
 
