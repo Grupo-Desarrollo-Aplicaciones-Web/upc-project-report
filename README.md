@@ -1186,6 +1186,12 @@ Las siguientes cinco exportaciones muestran explícitamente la composición móv
 | Detalle | US-007 | Sin abonos, compra no encontrada y compra pagada. |
 | Registrar abono | US-006 | Importe mayor al saldo, inválido o fallo de persistencia; no alterar movimientos. |
 
+**Pantallas complementarias TB2: acceso y préstamos.** Elaboración propia.
+
+![Wireframes de acceso en escritorio y móvil](assets/tb2/wireframe-sign-in-desktop-mobile.png)
+
+![Wireframes de préstamos en escritorio y móvil](assets/tb2/wireframe-loans-desktop-mobile.png)
+
 ### 4.4.2 Web Application Wireflow Diagrams
 
 [Wireflow local con pantallas y alternativas](assets/ux/tb1/wireflow.html). El recorrido de compra conecta lista, formulario y detalle; el de abono conecta detalle, formulario y saldo actualizado. Debe importarse/recrearse en FigJam, LucidChart u Overflow para el formato exigido. El Mermaid actualizado resume las rutas TB1 y distingue los accesos futuros:
@@ -1193,6 +1199,14 @@ Las siguientes cinco exportaciones muestran explícitamente la composición móv
 ![Lógica del wireflow](assets/architecture/web-wireflow.svg)
 
 [Fuente de lógica](assets/architecture/web-wireflow.mmd).
+
+**Wireflows con pantallas por user goal.** Cada diagrama muestra la ruta esperada y una ruta alternativa. Elaboración propia.
+
+![Wireflow para registrar una compra](assets/tb2/wireflow-purchase.png)
+
+![Wireflow para registrar un abono](assets/tb2/wireflow-payment.png)
+
+![Wireflow para consultar obligaciones](assets/tb2/wireflow-review.png)
 
 ### 4.4.3 Web Application Mock-ups
 
@@ -1217,6 +1231,12 @@ Las cuatro capturas adicionales incorporadas por Sebastián en la referencia loc
 ![Detalle histórico aportado](assets/ux/frontend-detail-es.png)
 
 ![Vista móvil histórica aportada](assets/ux/frontend-mobile-es.png)
+
+**Préstamos en la versión conectada (13/11/2026).**
+
+![Préstamos conectados en escritorio](assets/evidence/2026-11-13/loans-desktop.png)
+
+![Préstamos conectados en móvil](assets/evidence/2026-11-13/loans-mobile.png)
 
 ### 4.4.4 Web Application User Flow Diagrams
 
@@ -1285,6 +1305,16 @@ Cada identificador aparece en los diagramas y el wireflow. Esta matriz permite r
 | CON-05 | Datos locales ilegibles o almacenamiento no disponible; informa el fallo en lugar de presentar un dashboard válido. | Reintentar lectura o confirmar restablecimiento de la demo; este último reemplaza los datos ficticios. |
 
 Los casos de importe, fecha, referencia, proveedor, archivo y fallas del adaptador cuentan con pruebas de dominio; la [evidencia de navegador](docs/tb1/evidencia-local.md) registra el recorrido compra–abono–saldo, sobreabono y ruta inexistente. El resto de la matriz conserva su condición de contrato de diseño revisado contra el código, sin afirmar una ejecución no registrada. Préstamos/reportes y autenticación de servidor permanecen fuera de esta matriz TB1.
+
+#### User Flows con mock-ups
+
+Construidos con capturas de la aplicación para cada user goal, con happy path y unhappy path. Elaboración propia.
+
+![User Flow para registrar una compra](assets/tb2/userflow-purchase.png)
+
+![User Flow para registrar un abono](assets/tb2/userflow-payment.png)
+
+![User Flow para consultar obligaciones](assets/tb2/userflow-review.png)
 
 ## 4.5 Web Applications Prototyping
 
