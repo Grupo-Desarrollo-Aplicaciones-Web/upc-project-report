@@ -38,7 +38,8 @@ const decodeAnchor=anchor=>{try{return decodeURIComponent(anchor)}catch{return a
  p:has(>strong:only-child){break-after:avoid}
  p{break-inside:avoid}
  img[src*="-part-"]{max-height:225mm}
- h3.cover{margin:4px 0;font-size:12pt}
+ h3.cover{margin:2px 0;font-size:11.5pt}
+ .chapter>div[align] img{margin:0 auto 6px;max-width:30mm}
  table.stories th:nth-child(1){width:11%}table.stories th:nth-child(2){width:13%}table.stories th:nth-child(3){width:21%}table.stories th:nth-child(4){width:43%}table.stories th:nth-child(5){width:12%}table.stories tr{break-inside:auto}
  </style>${body}</html>`;
  const htmlPath=path.join(root,'.tb1-build/report.html');await fs.writeFile(htmlPath,html);
