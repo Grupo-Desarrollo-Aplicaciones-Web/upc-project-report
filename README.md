@@ -1755,6 +1755,10 @@ Los tiempos son una estimación académica reconstruida, no una declaración de 
 
 Las pruebas y el registro de cierre determinarán qué historias se aceptan. La velocidad se calculará sumando únicamente los SP de historias aceptadas según la Definition of Done.
 
+![Tablero del Sprint 1](assets/tb2/sprint-1-board.png)
+
+Tablero elaborado a partir del backlog textual. **Pendiente:** URL pública en Trello, Jira o YouTrack.
+
 #### 5.2.1.4 Development Evidence for Sprint Review
 
 **Evidencias disponibles**
@@ -2025,6 +2029,10 @@ La revisión de la rúbrica agrupa las subtareas originales en **siete Engineeri
 
 Los SHA de landing/frontend proceden del inventario local y no se presentan como commits remotos comprobados. Los SP y las horas son estimaciones distintas: **26 SP** para cuatro historias de frontend y **43 horas propuestas** para siete tareas agrupadas, procedentes de las doce subtareas originales e incluyendo trabajos adicionales.
 
+![Tablero del Sprint 2](assets/tb2/sprint-2-board.png)
+
+Tablero elaborado a partir del backlog textual. **Pendiente:** URL pública en Trello, Jira o YouTrack.
+
 #### 5.2.2.4 Development Evidence for Sprint Review
 
 La tabla completa de commits se guarda en [commits locales](docs/tb1/commits-locales.md). Se genera desde Git con repositorio, feature, hash, mensaje, cuerpo, fecha y autor. Los hashes de nuevos commits permanecen locales y pueden revisarse con git show.
@@ -2240,6 +2248,10 @@ Los nuevos commits utilizan la identidad Git de Miguel por instrucción del prop
 
 Este inventario registra bloques realizados; no inventa duración ni horas trabajadas. La descomposición en Engineering Tasks de 4–8 h, responsables acordados y estado del tablero académico debe confirmarse con el equipo. [Ficha Sprint 3](docs/sprints/sprint-03.md).
 
+![Tablero del Sprint 3](assets/tb2/sprint-3-board.png)
+
+Tablero elaborado a partir del backlog textual. **Pendiente:** URL pública en Trello, Jira o YouTrack.
+
 #### 5.2.3.4 Development Evidence for Sprint Review
 
 Los commits por repositorio, rama y usuario se registran en [evidencia AV2](docs/av2/estado-implementacion.md). La feature del informe conserva los commits de la rama unificada local y las aportaciones de main antes de corregir el contenido. Las referencias remotas ya guardadas se usan como antecedentes; no hubo push ni reescritura de autores.
@@ -2335,7 +2347,9 @@ El objetivo es publicar y validar la versión final. Las tareas tienen entre 4 y
 | — | Validación | T4-09 | Entrevistas de validación | Realizar 3 a 5 sesiones por segmento y registrar heurísticas. | 8 | Juan Manuel Santos | To-do |
 | — | Entrega | T4-10 | Videos finales | Editar About-the-Product y About-the-Team y publicarlos. | 8 | Equipo | To-do |
 
-**Pendiente del equipo:** crear el tablero del Sprint 4 en Trello, Jira o YouTrack e insertar captura y URL pública.
+![Tablero del Sprint 4](assets/tb2/sprint-4-board.png)
+
+Tablero elaborado a partir del backlog textual. **Pendiente:** URL pública en Trello, Jira o YouTrack.
 
 #### 5.2.4.4 Development Evidence for Sprint Review
 
