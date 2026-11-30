@@ -658,10 +658,10 @@ Al no incluirse sesiones de validación, no se registran hallazgos. Cada hallazg
 
 El video presenta el modelo de negocio, las características de CREDITOR y escenas de uso.
 
-[![Video About-the-Product](https://img.youtube.com/vi/LGV7hN8I4No/hqdefault.jpg)](https://youtu.be/LGV7hN8I4No)
+[![Video About-the-Product](https://i.ytimg.com/vi/kLtHpdSzqdw/maxresdefault.jpg)](https://youtu.be/kLtHpdSzqdw)
 
 | Dato | Registro |
 |---|---|
 | Título | Video about the product - Creditor |
-| URL | https://youtu.be/LGV7hN8I4No |
-| Duración | 00:19:08 |
+| URL | https://youtu.be/kLtHpdSzqdw |
+| Duración | 00:02:16 |

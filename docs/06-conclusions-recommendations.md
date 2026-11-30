@@ -42,10 +42,10 @@ Los assumptions sobre el comportamiento de S1 y S2 se mantienen abiertos.
 
 El video resume el trabajo del equipo y la experiencia de sus integrantes.
 
-[![Video About-the-Team](https://img.youtube.com/vi/RItoiUdxaiA/hqdefault.jpg)](https://youtu.be/RItoiUdxaiA)
+[![Video About-the-Team](https://img.youtube.com/vi/gpbIqF9gcA8/hqdefault.jpg)](https://youtu.be/gpbIqF9gcA8)
 
 | Dato | Registro |
 |---|---|
 | Título | Video about the team - Creditor |
-| URL | https://youtu.be/RItoiUdxaiA |
-| Duración | 00:02:55 |
+| URL | https://youtu.be/gpbIqF9gcA8 |
+| Duración | 00:03:33 |

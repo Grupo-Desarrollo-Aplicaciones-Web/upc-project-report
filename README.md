@@ -1742,13 +1742,13 @@ Al no incluirse sesiones de validación, no se registran hallazgos. Cada hallazg
 
 El video presenta el modelo de negocio, las características de CREDITOR y escenas de uso.
 
-[![Video About-the-Product](https://img.youtube.com/vi/LGV7hN8I4No/hqdefault.jpg)](https://youtu.be/LGV7hN8I4No)
+[![Video About-the-Product](https://i.ytimg.com/vi/kLtHpdSzqdw/maxresdefault.jpg)](https://youtu.be/kLtHpdSzqdw)
 
 | Dato | Registro |
 |---|---|
 | Título | Video about the product - Creditor |
-| URL | https://youtu.be/LGV7hN8I4No |
-| Duración | 00:19:08 |
+| URL | https://youtu.be/kLtHpdSzqdw |
+| Duración | 00:02:16 |
 
 # Conclusiones y recomendaciones
 
@@ -1792,13 +1792,13 @@ Los assumptions sobre el comportamiento de S1 y S2 se mantienen abiertos.
 
 El video resume el trabajo del equipo y la experiencia de sus integrantes.
 
-[![Video About-the-Team](https://img.youtube.com/vi/RItoiUdxaiA/hqdefault.jpg)](https://youtu.be/RItoiUdxaiA)
+[![Video About-the-Team](https://img.youtube.com/vi/gpbIqF9gcA8/hqdefault.jpg)](https://youtu.be/gpbIqF9gcA8)
 
 | Dato | Registro |
 |---|---|
 | Título | Video about the team - Creditor |
-| URL | https://youtu.be/RItoiUdxaiA |
-| Duración | 00:02:55 |
+| URL | https://youtu.be/gpbIqF9gcA8 |
+| Duración | 00:03:33 |
 
 # Bibliografía
 
